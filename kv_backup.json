@@ -10005,9 +10005,9 @@
     },
     "download": {
       "region": "CUSA57220 - USA",
-      "size": "63.3GB",
+      "size": "67.3GB",
       "format": "pkg",
-      "update": "1.07 - Offline Unlock - Plantillas",
+      "update": "1.10 - Offline Unlock - Plantillas",
       "fw": "5.05+",
       "languages": "Multi idioma (Latino-Castellano)",
       "thanks": "Opoisso893/Golemnight",
@@ -17489,6 +17489,384 @@
         {
           "label": "Mediafire",
           "url": "https://ouo.io/qgc5Q6m",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "port-dantes-inferno",
+    "console": "switch",
+    "title": "Dante's Inferno (Port)",
+    "genre": "Acción - Aventura - Fantasía",
+    "developer": "Visceral Games",
+    "publisher": "Electronic Arts",
+    "year": 2010,
+    "rating": 73,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7f1d1d",
+    "cover": "http://imgfz.com/i/2Fbd8no.jpeg",
+    "trailer": "UUOZRRU_Dyg",
+    "screenshots": [
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/utpwtdyfvpbmdnr7jnig.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/hhga6cwweehsjbeoihqa.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/irr05khspuaqxaotdrqx.jpg"
+    ],
+    "description": {
+      "es": "Port para Nintendo Switch del acción-aventura de Dante, un cruzado que lucha por las nueve capas del Infierno para rescatar a Beatriz. Combate cuerpo a cuerpo, poderes divinos y escenas adaptadas.",
+      "en": "Nintendo Switch port of the Dante action-adventure in which a crusader fights through the nine circles of Hell to rescue Beatrice. Melee combat, divine powers and adapted cutscenes."
+    },
+    "download": {
+      "region": "",
+      "size": "5.56GB",
+      "format": "nro",
+      "update": "",
+      "fw": "",
+      "languages": "Español",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/zNok4C",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "drill-core-switch",
+    "console": "switch",
+    "title": "Drill Core",
+    "genre": "Simulación - Minería - Estrategia",
+    "developer": "Hungry Couch Games",
+    "publisher": "tinyBuild",
+    "year": 2025,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#ea580c",
+    "cover": "http://imgfz.com/i/KIc07sg.jpeg",
+    "trailer": "KQ0fldGgZW0",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2821800/ss_2ac26a5f307948e2dbf1b9c575ae61c89b83a402.1920x1080.jpg?t=1791454206",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2821800/ss_952aad7ccbc8ac6556f7d51c8fd408973ace5cac.1920x1080.jpg?t=1791454206",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2821800/ss_b12a650cc9c75f04593f5f1a68187fd6225bca91.1920x1080.jpg?t=1791454206"
+    ],
+    "description": {
+      "es": "Simulador de minería en el que perforas estratos, extraes recursos y mejoras tu equipo para llegar cada vez más lejos. Incluye el update 1.0.1 y requiere firmware 22.1.0.",
+      "en": "A mining simulator in which you drill through strata, collect resources and upgrade your gear to go deeper. Includes update 1.0.1 and requires firmware 22.1.0."
+    },
+    "download": {
+      "region": "010094D023A28000",
+      "size": "2.75GB",
+      "format": "xci",
+      "update": "1.0.1",
+      "fw": "22.1.0",
+      "languages": "Multi idioma",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/49fLctx",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "game-builder-garage-switch",
+    "console": "switch",
+    "title": "Game Builder Garage",
+    "genre": "Educación - Programación - Creatividad",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "year": 2021,
+    "rating": 77,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#dc2626",
+    "cover": "http://imgfz.com/i/KfNshVn.jpeg",
+    "trailer": "SXG4KdstVw4",
+    "screenshots": [
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc9h2x.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc9h2y.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/sc9h2z.jpg"
+    ],
+    "description": {
+      "es": "Programa tus propios juegos en Nintendo Switch con Nodon, personajes que representan piezas de código. Aprende lógica y diseño con lecciones guiadas y crea minijuegos para compartir.",
+      "en": "Program your own games on Nintendo Switch with Nodon, characters that represent code nodes. Learn logic and design through guided lessons and create minigames to share."
+    },
+    "download": {
+      "region": "0100FA5010788000",
+      "size": "1GB",
+      "format": "xci",
+      "update": "1.1.1",
+      "fw": "20.2.0",
+      "languages": "Multi idioma",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/0wx45z",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "port-castlevania-rondo-of-blood",
+    "console": "switch",
+    "title": "Castlevania Rondo of Blood (Port)",
+    "genre": "Plataformas - Acción - Clásico",
+    "developer": "Konami",
+    "publisher": "Konami",
+    "year": 1993,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#b91c1c",
+    "cover": "http://imgfz.com/i/TZVviNE.jpeg",
+    "trailer": "w-x0HgqxdGk",
+    "screenshots": [
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scjfeu.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scjfev.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/scjfew.jpg"
+    ],
+    "description": {
+      "es": "Port para Nintendo Switch del clásico de 1993. Richter Belmont recorre el castillo de Drácula para rescatar a Annette y derrotar al conde, con niveles alternativos y lazarillos.",
+      "en": "A Nintendo Switch port of the 1993 classic. Richter Belmont explores Dracula’s castle to rescue Annette and defeat the count, with alternate stages and familiar companions."
+    },
+    "download": {
+      "region": "",
+      "size": "667MB",
+      "format": "nro",
+      "update": "1.2.1",
+      "fw": "",
+      "languages": "Inglés",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/B3q3Nk",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "neighbours-back-from-hell-switch",
+    "console": "switch",
+    "title": "Neighbours back From Hell",
+    "genre": "Estrategia - Simulación - Comedia",
+    "developer": "Farbworks",
+    "publisher": "THQ Nordic",
+    "year": 2020,
+    "rating": 63,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#16a34a",
+    "cover": "http://imgfz.com/i/hZ0SpDr.jpeg",
+    "trailer": "2rAh4SkvOWM",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283190/ss_0650a1d4a6868de0b8d79a17eb8cccb7e5035ca6.1920x1080.jpg?t=1793708074",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283190/ss_696a9249dffcce14b487083e98591fd8ce71bb01.1920x1080.jpg?t=1793708074",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1283190/ss_94b1148b15f661db01bef272a4f82657f385476b.1920x1080.jpg?t=1793708074"
+    ],
+    "description": {
+      "es": "Remake del clásico de 2001. Controla a Tommy y a su vecino Wilbur en una guerra de bromas: elabora artilugios, colócate en su piso y completa misiones sin que te descubran.",
+      "en": "A remake of the 2001 classic. Control Tommy and his neighbor Wilbur in a prank war: build gadgets, sneak into his flat and complete missions without getting caught."
+    },
+    "download": {
+      "region": "01008C20131E2000",
+      "size": "2.54GB",
+      "format": "xci",
+      "update": "1.0.1",
+      "fw": "10.2.0",
+      "languages": "Inglés, Francés, Italiano, Alemán, Español, Árabe, Japonés, Polaco, Ruso, Húngaro, Chino simplificado",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/hBFWpX",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-king-is-watching-switch",
+    "console": "switch",
+    "title": "The King is Watching",
+    "genre": "Estrategia - Gestión - Construcción",
+    "developer": "Hypnohead",
+    "publisher": "tinyBuild",
+    "year": 2025,
+    "rating": 80,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#eab308",
+    "cover": "http://imgfz.com/i/9dnj7g5.jpeg",
+    "trailer": "3Syy4noFaRE",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/bcc1b6c146b2420210e72118fc33074db1e6bafd/ss_bcc1b6c146b2420210e72118fc33074db1e6bafd.1920x1080.jpg?t=1794219104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/b066f4b8bfecc720beb6a477ad201027ad154155/ss_b066f4b8bfecc720beb6a477ad201027ad154155.1920x1080.jpg?t=1794219104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/425ca3619b69f688aa127b382a2859695f14a3d0/ss_425ca3619b69f688aa127b382a2859695f14a3d0.1920x1080.jpg?t=1794219104"
+    ],
+    "description": {
+      "es": "Juego de estrategia y gestión en el que el rey observa desde su trono: coloca edificios, produce recursos y defiende tu reino de los enemigos. Incluye update 1.0.10.",
+      "en": "A strategy and management game in which the king watches from his throne: place buildings, produce resources and defend your kingdom from enemies. Includes update 1.0.10."
+    },
+    "download": {
+      "region": "0100F2B023A26000",
+      "size": "661MB",
+      "format": "xci",
+      "update": "1.0.10",
+      "fw": "23.0.0",
+      "languages": "Inglés, Alemán, Español, Ruso, Chino simplificado, Francés, Japonés, Coreano, Polaco, Portugués (Brasil)",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/SpC078",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "reventure-switch",
+    "console": "switch",
+    "title": "Reventure",
+    "genre": "Plataformas - Aventura - Indie",
+    "developer": "Pixelatto",
+    "publisher": "Pixelatto",
+    "year": 2019,
+    "rating": 83,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#22c55e",
+    "cover": "http://imgfz.com/i/oi8Tlwh.jpeg",
+    "trailer": "4t85CyZc3Vg",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900270/ss_280e5e5e4fe6648365e83135285b8949666a86e1.1920x1080.jpg?t=1726659631",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900270/ss_25afdd05b18339add7e1e5f5e85aeea46a5d6b76.1920x1080.jpg?t=1726659631",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/900270/ss_cf4e76c578505adf97c7121e9ee43c80ffd6dc7f.1920x1080.jpg?t=1726659631"
+    ],
+    "description": {
+      "es": "Plataformas indie con 100 finales posibles. Explora, muere, experimenta y descubre todos los secretos del reino mientras intentas rescatar a la princesa. Incluye update 1.8.10(1).",
+      "en": "An indie platformer with 100 possible endings. Explore, die, experiment and uncover every secret in the kingdom while trying to rescue the princess. Includes update 1.8.10(1)."
+    },
+    "download": {
+      "region": "0100E2E00EA42000",
+      "size": "482MB",
+      "format": "xci",
+      "update": "1.8.10(1)",
+      "fw": "10.2.0",
+      "languages": "Inglés, Español, Chino simplificado, Alemán, Japonés, Francés, Coreano, Español (Latinoamérica), Polaco, Portugués (Portugal), Portugués (Brasil), Turco, Ruso, Italiano",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/IVQiDVY",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aggelos-2-switch",
+    "console": "switch",
+    "title": "Aggelos 2",
+    "genre": "Plataformas - Acción - Retro",
+    "developer": "WONDERBOY BOBI",
+    "publisher": "PQube - PixelHeart",
+    "year": 2026,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#3b82f6",
+    "cover": "http://imgfz.com/i/cbfli4V.jpeg",
+    "trailer": "8DCziwJjxvU",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2864290/92f18816d98ed5dff555f58a98fb2b440df48718/ss_92f18816d98ed5dff555f58a98fb2b440df48718.1920x1080.jpg?t=1792149155",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2864290/896db4333bf03c9703359e45f051d989b66346c4/ss_896db4333bf03c9703359e45f051d989b66346c4.1920x1080.jpg?t=1792149155",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2864290/9ad770aa4e0b70d0aa0debd2733aa77de6eac195/ss_9ad770aa4e0b70d0aa0debd2733aa77de6eac195.1920x1080.jpg?t=1792149155"
+    ],
+    "description": {
+      "es": "Secuela del plataformas retro de inspiración 16 bits: salta, golpea y usa los poderes de la armadura mágica para recorrer nuevos mundos. Incluye update 1.0.5.",
+      "en": "The sequel to the retro 16-bit-inspired platformer: jump, slash and use the powers of the magic armor to explore new worlds. Includes update 1.0.5."
+    },
+    "download": {
+      "region": "010040F01EC60000",
+      "size": "224MB",
+      "format": "xci",
+      "update": "1.0.5",
+      "fw": "22.5.0",
+      "languages": "Inglés, Francés, Italiano, Alemán, Español, Japonés, Coreano, Portugués (Brasil), Ruso, Chino simplificado, Chino tradicional",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/P49aj9T",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aggelos-switch",
+    "console": "switch",
+    "title": "Aggelos",
+    "genre": "Plataformas - Acción - Retro",
+    "developer": "Storybird Games",
+    "publisher": "PQube - Look At My Game",
+    "year": 2018,
+    "rating": 79,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#f97316",
+    "cover": "http://imgfz.com/i/fMacg6e.jpeg",
+    "trailer": "2FzJbEPbLEI",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717310/ss_ab542ab6166320d0cec54b750219f72c4be26c91.1920x1080.jpg?t=1792061006",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717310/ss_c2e42d60bb7cddf5a805151417deab70f4e106f3.1920x1080.jpg?t=1792061006",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/717310/ss_0cda82a3bcc389965a96acb5e4808b9f19cdb993.1920x1080.jpg?t=1792061006"
+    ],
+    "description": {
+      "es": "Plataformas de acción inspirado en los clásicos de 16 bits con gráficos modernos. Encarna a un joven guerrero con una armadura mágica y explora un mundo lleno de secretos. Incluye update 1.0.2.",
+      "en": "An action platformer inspired by 16-bit classics with modern visuals. Play as a young warrior in magic armor and explore a world full of secrets. Includes update 1.0.2."
+    },
+    "download": {
+      "region": "010004D00A9C0000",
+      "size": "220MB",
+      "format": "xci",
+      "update": "1.0.2",
+      "fw": "8.0.1",
+      "languages": "Inglés, Francés, Italiano, Alemán, Español, Portugués (Brasil), Ruso, Japonés, Coreano, Chino simplificado, Chino tradicional",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/3mY0eU",
           "color": "blue"
         }
       ]
