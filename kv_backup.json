@@ -17871,5 +17871,257 @@
         }
       ]
     }
+  },
+  {
+    "id": "port-god-of-war-collection",
+    "console": "switch",
+    "title": "God of War Collection (Port)",
+    "genre": "Acción - Aventura - Remasterización",
+    "developer": "Santa Monica Studio - Bluepoint Games",
+    "publisher": "Sony Computer Entertainment",
+    "year": 2009,
+    "rating": 91,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#991b1b",
+    "cover": "http://imgfz.com/i/Pr3M6fE.jpeg",
+    "trailer": "Tmky6p11PO4",
+    "screenshots": [
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/clxy4eu72wuh2iqex951.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/ecmixpafvlefv912xumh.jpg",
+      "https://images.igdb.com/igdb/image/upload/t_screenshot_huge/v4lkq75owrpq8qwvso4r.jpg"
+    ],
+    "description": {
+      "es": "Port para Nintendo Switch de la colección que reúne God of War y God of War II remasterizados en HD. Kratos se enfrenta a los dioses del Olimpo en una saga de mitología griega con combate cuerpo a cuerpo, poderes divinos y acertijos. Incluye update v1.4.",
+      "en": "Nintendo Switch port of the collection that brings God of War and God of War II remastered in HD. Kratos clashes with the gods of Olympus in a Greek mythology saga featuring melee combat, divine powers and puzzles. Includes update v1.4."
+    },
+    "download": {
+      "region": "",
+      "size": "3.42GB",
+      "format": "nro",
+      "update": "v1.4",
+      "fw": "",
+      "languages": "Inglés,Español, Portugués",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/4YneY2",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "stray-ps4",
+    "console": "ps4",
+    "title": "Stray",
+    "genre": "Aventura - Plataformas - Indie",
+    "developer": "BlueTwelve Studio",
+    "publisher": "Annapurna Interactive",
+    "year": 2022,
+    "rating": 83,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#dc2626",
+    "cover": "http://imgfz.com/i/EGc1K5T.jpeg",
+    "trailer": "4uP2MyUL49s",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_88e209a90c2039fa76bca6fa08c641365be38d50.1920x1080.jpg?t=1785424330",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_e8f0cbd5efdba352e89c4cfcee3fe991a1e1be8a.1920x1080.jpg?t=1785424330",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_2221af260c64362fdc835a9dca65f6f1d1192b25.1920x1080.jpg?t=1785424330"
+    ],
+    "description": {
+      "es": "Aventura en tercera persona en la que encarnas a un gato perdido en una ciudad futurista habitada por robots. Explora azoteas y callejones, resuelve acertijos y descubre los secretos de un mundo olvidado.",
+      "en": "Third-person adventure in which you play as a lost cat in a futuristic city inhabited by robots. Explore rooftops and alleys, solve puzzles and uncover the secrets of a forgotten world."
+    },
+    "download": {
+      "region": "CUSA24899 - EUR",
+      "size": "12.2GB",
+      "format": "pkg",
+      "update": "1.04",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Opoisso893/Golemnight",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/G9cVULF",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "call-of-duty-modern-warfare-remastered-ps4",
+    "console": "ps4",
+    "title": "Call of Duty: Modern Warfare Remastered",
+    "genre": "Shooter - Acción - FPS",
+    "developer": "Infinity Ward - Raven Software",
+    "publisher": "Activision",
+    "year": 2016,
+    "rating": 83,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "Sí",
+    "color": "#65a30d",
+    "cover": "http://imgfz.com/i/fLCJKOp.jpeg",
+    "trailer": "l-eMi1xJ2dM",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/ss_baab41763828721dd15f6dcba7c860b091a732ed.1920x1080.jpg?t=1780963789",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/ss_2b4d64fa2d2bf220b977313d0dfddc8cdb2a69d8.1920x1080.jpg?t=1780963789",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/ss_1a25c64a4859259891d17b1d9f61565464d8371c.1920x1080.jpg?t=1780963789"
+    ],
+    "description": {
+      "es": "Remasterización del clásico shooter de 2007 con gráficos mejorados, sonido remasterizado y todo el contenido de la campaña y el multijugador. Incluye update 1.15 con DLC.",
+      "en": "Remaster of the 2007 classic shooter with enhanced graphics, remastered audio and all campaign and multiplayer content. Includes update 1.15 with DLC."
+    },
+    "download": {
+      "region": "CUSA05379 - EUR",
+      "size": "73.4GB",
+      "format": "pkg",
+      "update": "1.15 - DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Fugazi",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/NtomvG",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crysis-remastered-ps4",
+    "console": "ps4",
+    "title": "Crysis Remastered",
+    "genre": "Shooter - Acción - FPS",
+    "developer": "Crytek - Saber Interactive",
+    "publisher": "Crytek",
+    "year": 2020,
+    "rating": 66,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#0ea5e9",
+    "cover": "http://imgfz.com/i/A25duWg.jpeg",
+    "trailer": "u6gsOQ8HZAU",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715130/ss_f221ed82ba1b8787b777c7ccc31e04eacd1bf68a.1920x1080.jpg?t=1785838535",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715130/ss_f3c0ba0afbdfbcbbb6771910d34ddbea59476870.1920x1080.jpg?t=1785838535",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715130/ss_4f69969428b3120206b0c0f8fc1803c4f111d3cb.1920x1080.jpg?t=1785838535"
+    ],
+    "description": {
+      "es": "Remasterización del shooter de 2007. Con el nanotraje puedes usar invisibilidad y blindaje mientras investigas la isla Lingshan y enfrentas una invasión alienígena. Incluye gráficos mejorados y update 1.03.",
+      "en": "Remaster of the 2007 shooter. Using the nanosuit you can cloak and armor up while investigating Lingshan Island and facing an alien invasion. Includes enhanced visuals and update 1.03."
+    },
+    "download": {
+      "region": "CUSA18671 - EUR",
+      "size": "12GB",
+      "format": "pkg",
+      "update": "1.03",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Arczi & CyB1K",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/26NMnMY",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crysis-2-remastered-ps4",
+    "console": "ps4",
+    "title": "Crysis 2 Remastered",
+    "genre": "Shooter - Acción - FPS",
+    "developer": "Crytek - Saber Interactive",
+    "publisher": "Crytek",
+    "year": 2022,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#22c55e",
+    "cover": "http://imgfz.com/i/s8SWyqM.jpeg",
+    "trailer": "njoqC5OJA0U",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096600/ss_0ed63f13ba29792d243b30c82a63269cb0a5b98a.1920x1080.jpg?t=1783414847",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096600/ss_229ae1551d02d05435b96076278448bfb8758e9e.1920x1080.jpg?t=1783414847",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096600/ss_bb34205939cc5b5d7a4499b2d9527129af51848b.1920x1080.jpg?t=1783414847"
+    ],
+    "description": {
+      "es": "Remasterización de la secuela ambientada en una Nueva York devastada por los Ceph. El nanotraje 2.0 permite personalizar armadura, invisibilidad y fuerza para sobrevivir a la invasión. Incluye update 1.02.",
+      "en": "Remaster of the sequel set in a New York devastated by the Ceph. The Nanosuit 2.0 lets you customize armor, cloaking and strength to survive the invasion. Includes update 1.02."
+    },
+    "download": {
+      "region": "CUSA18658 - USA",
+      "size": "18GB",
+      "format": "pkg",
+      "update": "1.02",
+      "fw": "8.50+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Droby25 & Pout",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/ZPGVaz",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crysis-3-remastered-ps4",
+    "console": "ps4",
+    "title": "Crysis 3 Remastered",
+    "genre": "Shooter - Acción - FPS",
+    "developer": "Crytek - Saber Interactive",
+    "publisher": "Crytek",
+    "year": 2022,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#f97316",
+    "cover": "http://imgfz.com/i/pPEeyJK.jpeg",
+    "trailer": "zSFLMW5d_6w",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096610/ss_e021f1aa86abae2b94ef5d11b1763f27d029cf06.1920x1080.jpg?t=1783415156",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096610/ss_aa4bd9e63e9742862ea011114bfc352ea1c3e05d.1920x1080.jpg?t=1783415156",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096610/ss_0642a1aee02b99a26a314ae840d42e00460a1340.1920x1080.jpg?t=1783415156"
+    ],
+    "description": {
+      "es": "Remasterización de la tercera entrega. En 2047, Nueva York vive bajo un nanodomo y Prophet debe usar el nanotraje y un arco de alta tecnología para enfrentar a CELL y a los Ceph. Incluye update 1.02.",
+      "en": "Remaster of the third entry. In 2047 New York lives under a nanodome and Prophet must use the nanosuit and a high-tech bow to take on CELL and the Ceph. Includes update 1.02."
+    },
+    "download": {
+      "region": "CUSA18657 - USA",
+      "size": "10.6GB",
+      "format": "pkg",
+      "update": "1.02",
+      "fw": "8.50+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Droby25 & Pout",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/HqIrn5",
+          "color": "blue"
+        }
+      ]
+    }
   }
 ]
