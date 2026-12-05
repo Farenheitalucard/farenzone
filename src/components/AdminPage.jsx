@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { useSearchParams, Link } from 'react-router-dom'
 import { getConsole, setConsoles, loadConsolesFromApi } from '../data/consoles'
 import { setGames, sortByTitle } from '../data/store'
 import { useGames } from '../hooks/useGames'
@@ -78,7 +78,7 @@ const permLabels = {
 }
 
 export function AdminPage() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
   const { token, user, isAdmin, checking, login, logout, updateUser, hasPerm, isSuperadmin } = useAdmin()
   const [searchParams, setSearchParams] = useSearchParams()
   const games = useGames()
@@ -112,6 +112,16 @@ export function AdminPage() {
 
   const [backupStatus, setBackupStatus] = useState('')
   const [backupRunning, setBackupRunning] = useState(false)
+
+  const [comments, setComments] = useState([])
+  const [commentFilter, setCommentFilter] = useState('pending')
+  const [commentCounts, setCommentCounts] = useState({ pending: 0, approved: 0, spam: 0 })
+  const [commentsEnabled, setCommentsEnabled] = useState(true)
+  const [loadingComments, setLoadingComments] = useState(false)
+  const [commentsError, setCommentsError] = useState('')
+  const [replyingTo, setReplyingTo] = useState(null)
+  const [replyBody, setReplyBody] = useState('')
+  const [sendingReply, setSendingReply] = useState(false)
 
   const editParam = searchParams.get('edit')
 
@@ -425,6 +435,147 @@ export function AdminPage() {
     if (isAdmin && (isSuperadmin || hasPerm('users')) && adminTab === 'users') loadUsers()
   }, [isAdmin, adminTab])
 
+  async function loadComments(status = commentFilter) {
+    setLoadingComments(true)
+    setCommentsError('')
+    try {
+      const res = await fetch(`/api/admin/comments?status=${status}`, {
+        headers: { 'x-admin-token': token },
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || t.admin.commentsLoadError)
+      setComments(data.comments || [])
+      setCommentCounts(data.counts || { pending: 0, approved: 0, spam: 0 })
+      setCommentsEnabled(data.enabled !== false)
+    } catch (e) {
+      setCommentsError(e.message || t.admin.commentsLoadError)
+    } finally {
+      setLoadingComments(false)
+    }
+  }
+
+  async function loadCommentCounts() {
+    try {
+      const res = await fetch('/api/admin/comments?status=pending&limit=1', {
+        headers: { 'x-admin-token': token },
+      })
+      if (!res.ok) return
+      const data = await res.json()
+      if (data.counts) setCommentCounts(data.counts)
+      if (data.enabled === false) setCommentsEnabled(false)
+    } catch {
+      /* ignore */
+    }
+  }
+
+  useEffect(() => {
+    if (isAdmin && hasPerm('games')) loadCommentCounts()
+  }, [isAdmin])
+
+  useEffect(() => {
+    if (isAdmin && hasPerm('games') && adminTab === 'comments') loadComments(commentFilter)
+  }, [isAdmin, adminTab, commentFilter])
+
+  async function setCommentStatus(id, status) {
+    setMsg('')
+    try {
+      const res = await fetch('/api/admin/comments', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json', 'x-admin-token': token },
+        body: JSON.stringify({ id, status }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || t.admin.error)
+      setMsg(t.admin.saved)
+      loadComments()
+    } catch (e) {
+      setMsg(e.message || t.admin.error)
+    }
+  }
+
+  async function toggleCommentLike(id, liked) {
+    setMsg('')
+    try {
+      const res = await fetch('/api/admin/comments', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json', 'x-admin-token': token },
+        body: JSON.stringify({ id, liked: !liked }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || t.admin.commentsLikeError)
+      setComments((list) => list.map((c) => (c.id === id ? { ...c, liked: !liked } : c)))
+      setMsg(t.admin.saved)
+    } catch (e) {
+      setMsg(e.message || t.admin.commentsLikeError)
+    }
+  }
+
+  async function deleteComment(id) {
+    if (!window.confirm(t.admin.commentsDeleteConfirm)) return
+    setMsg('')
+    try {
+      const res = await fetch(`/api/admin/comments?id=${encodeURIComponent(id)}`, {
+        method: 'DELETE',
+        headers: { 'x-admin-token': token },
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || t.admin.error)
+      setMsg(t.admin.saved)
+      loadComments()
+    } catch (e) {
+      setMsg(e.message || t.admin.error)
+    }
+  }
+
+  function startAdminReply(id) {
+    setReplyingTo(id)
+    setReplyBody('')
+    setMsg('')
+  }
+
+  function cancelAdminReply() {
+    setReplyingTo(null)
+    setReplyBody('')
+  }
+
+  async function sendAdminReply(parentId) {
+    const body = replyBody.trim()
+    if (body.length < 3) {
+      setMsg(t.admin.commentsReplyError)
+      return
+    }
+    setSendingReply(true)
+    setMsg('')
+    try {
+      const res = await fetch('/api/admin/comments', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-admin-token': token },
+        body: JSON.stringify({ action: 'reply', parent: parentId, body }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || t.admin.commentsReplyError)
+      setMsg(t.admin.commentsReplySent)
+      setReplyingTo(null)
+      setReplyBody('')
+      loadComments()
+    } catch (e) {
+      setMsg(e.message || t.admin.commentsReplyError)
+    } finally {
+      setSendingReply(false)
+    }
+  }
+
+  const commentDateFormat = new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'es-ES', {
+    dateStyle: 'medium',
+    timeStyle: 'short',
+  })
+
+  function commentStatusLabel(status) {
+    if (status === 'approved') return t.admin.commentsApproved
+    if (status === 'spam') return t.admin.commentsSpam
+    return t.admin.commentsPending
+  }
+
   async function saveUser(e) {
     e.preventDefault()
     if (!userDraft) return
@@ -600,6 +751,11 @@ export function AdminPage() {
             <button type="button" className={`admin-tab${adminTab === 'games' ? ' admin-tab-active' : ''}`} onClick={() => setAdminTab('games')} disabled={!hasPerm('games')}>Juegos ({games.length})</button>
             <button type="button" className={`admin-tab${adminTab === 'consoles' ? ' admin-tab-active' : ''}`} onClick={() => setAdminTab('consoles')} disabled={!hasPerm('consoles')}>Consolas ({allConsoles.length})</button>
             <button type="button" className={`admin-tab${adminTab === 'header' ? ' admin-tab-active' : ''}`} onClick={() => setAdminTab('header')} disabled={!hasPerm('header')}>Encabezado</button>
+            {hasPerm('games') && (
+              <button type="button" className={`admin-tab${adminTab === 'comments' ? ' admin-tab-active' : ''}`} onClick={() => setAdminTab('comments')}>
+                {t.admin.commentsTab}{commentCounts.pending ? ` (${commentCounts.pending})` : ''}
+              </button>
+            )}
             {(isSuperadmin || hasPerm('users')) && (
               <button type="button" className={`admin-tab${adminTab === 'users' ? ' admin-tab-active' : ''}`} onClick={() => setAdminTab('users')}>Usuarios</button>
             )}
@@ -787,6 +943,114 @@ export function AdminPage() {
                     </div>
                   </li>
                 ))}
+              </ul>
+            )}
+          </>
+        ) : adminTab === 'comments' ? (
+          <>
+            <div className="admin-toolbar admin-comments-toolbar">
+              {['pending', 'approved', 'spam'].map((status) => (
+                <button
+                  key={status}
+                  type="button"
+                  className={`admin-filter${commentFilter === status ? ' admin-filter-active' : ''}`}
+                  onClick={() => setCommentFilter(status)}
+                >
+                  {commentStatusLabel(status)} ({commentCounts[status] || 0})
+                </button>
+              ))}
+              <button type="button" onClick={() => loadComments()} disabled={loadingComments}>{t.admin.commentsRefresh}</button>
+            </div>
+            {!commentsEnabled ? (
+              <p className="admin-empty">{t.admin.commentsNotConfigured}</p>
+            ) : loadingComments ? (
+              <p className="admin-empty">Cargando…</p>
+            ) : commentsError ? (
+              <p className="admin-empty">{commentsError}</p>
+            ) : comments.length === 0 ? (
+              <p className="admin-empty">{t.admin.commentsEmpty}</p>
+            ) : (
+              <ul className="admin-list admin-comments-list">
+                {comments.map((c) => {
+                  const game = games.find((g) => g.id === c.gameId)
+                  return (
+                    <li key={c.id} className="admin-comment">
+                      <div className="admin-comment-head">
+                        <strong>{c.name}</strong>
+                        {c.isAdmin && (
+                          <span className="admin-comment-badge admin-comment-admin">
+                            {t.admin.commentsAdminBadge}
+                          </span>
+                        )}
+                        <span className="admin-comment-game">
+                          {game ? <Link to={`/juego/${game.id}`}>{game.title}</Link> : c.gameId}
+                        </span>
+                        <span className={`admin-comment-badge admin-comment-${c.status}`}>{commentStatusLabel(c.status)}</span>
+                        <time>{c.createdAt ? commentDateFormat.format(c.createdAt) : ''}</time>
+                      </div>
+                      {c.parentId && (
+                        <p className="admin-comment-parent">
+                          ↳ {t.admin.commentsInReplyTo}{' '}
+                          <strong>{c.parentName || c.parentId}</strong>
+                          {c.parentBody
+                            ? `: ${c.parentBody.slice(0, 90)}${c.parentBody.length > 90 ? '…' : ''}`
+                            : ''}
+                        </p>
+                      )}
+                      <p className="admin-comment-body">{c.body}</p>
+                      {replyingTo === c.id ? (
+                        <div className="admin-reply-form">
+                          <textarea
+                            rows={3}
+                            value={replyBody}
+                            onChange={(e) => setReplyBody(e.target.value)}
+                            placeholder={t.admin.commentsReplyPlaceholder}
+                            maxLength={800}
+                          />
+                          <div className="admin-row-actions">
+                            <button
+                              type="button"
+                              className="admin-btn-primary"
+                              onClick={() => sendAdminReply(c.id)}
+                              disabled={sendingReply}
+                            >
+                              {sendingReply ? '…' : t.admin.commentsSendReply}
+                            </button>
+                            <button type="button" onClick={cancelAdminReply}>
+                              {t.admin.cancel}
+                            </button>
+                          </div>
+                        </div>
+                      ) : (
+                        <div className="admin-row-actions">
+                          <button
+                            type="button"
+                            className={`admin-heart-btn${c.liked ? ' admin-heart-btn-on' : ''}`}
+                            onClick={() => toggleCommentLike(c.id, c.liked)}
+                            aria-pressed={!!c.liked}
+                          >
+                            {c.liked ? `❤️ ${t.admin.commentsUnlike}` : `🤍 ${t.admin.commentsLike}`}
+                          </button>
+                          {!c.parentId && (
+                            <button type="button" onClick={() => startAdminReply(c.id)}>
+                              {t.admin.commentsReply}
+                            </button>
+                          )}
+                          {c.status !== 'approved' && (
+                            <button type="button" onClick={() => setCommentStatus(c.id, 'approved')}>{t.admin.commentsApprove}</button>
+                          )}
+                          {c.status === 'approved' && (
+                            <button type="button" onClick={() => setCommentStatus(c.id, 'pending')}>{t.admin.commentsHide}</button>
+                          )}
+                          {c.status !== 'spam' && (
+                            <button type="button" onClick={() => setCommentStatus(c.id, 'spam')}>{t.admin.commentsMarkSpam}</button>
+                          )}
+                          <button type="button" className="admin-btn-danger" onClick={() => deleteComment(c.id)}>{t.admin.delete}</button>
+                        </div>
+                      )}
+                    </li>
+                  )
+                })}
               </ul>
             )}
           </>

@@ -9,6 +9,7 @@ import { useAdmin } from '../admin-context'
 import { ScreenshotGallery } from './ScreenshotGallery'
 import { DownloadInfo } from './DownloadInfo'
 import { RecommendedGames } from './RecommendedGames'
+import { Comments } from './Comments'
 
 export function GameDetail() {
   const { id } = useParams()
@@ -116,6 +117,8 @@ export function GameDetail() {
               </div>
             ))}
           </dl>
+
+          <Comments gameId={game.id} />
 
           <Link to={`/consola/${game.console}`} className="btn-back">
             ← {t.game.backToConsole} {consoleInfo.name}

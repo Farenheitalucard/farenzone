@@ -6,3 +6,12 @@ compatibility_date = "2026-08-15"
 [[env.production.kv_namespaces]]
 id = "c8ab541aac974885a9094c8b5a352e8e"
 binding = "GAMES_KV"
+
+# Comentarios (D1).
+[[env.production.d1_databases]]
+binding = "COMMENTS_DB"
+database_name = "farenzone-comments"
+database_id = "7a9ad2c7-b87b-444f-b964-144c389052ea"
+
+[env.production.vars]
+TURNSTILE_SITE_KEY = "0x4AAAAAAGglKdYg7za9UQ1s"
