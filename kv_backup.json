@@ -3499,6 +3499,11 @@
           "label": "Save Data",
           "url": "https://ouo.io/yUUgLA",
           "color": "blue"
+        },
+        {
+          "label": "Mod Latino",
+          "url": "https://ouo.io/bbY7ikb",
+          "color": "blue"
         }
       ]
     }
@@ -5559,25 +5564,33 @@
     "cooperativo": "Local y online",
     "multijugador": "Local y online",
     "color": "#4CAF50",
-    "cover": "",
+    "cover": "http://imgfz.com/i/cEt2OmX.png",
     "trailer": "r_-yjKYfp9Y",
     "screenshots": [
-      "https://img.youtube.com/vi/r_-yjKYfp9Y/mqdefault.jpg"
+      "https://cdn.mobygames.com/promos/7321496-pico-park-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/7323454-pico-park-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/7321481-pico-park-screenshot.jpg"
     ],
     "description": {
       "es": "Juego de accion cooperativa para 2-8 jugadores. Consigue todas las llaves y llega a la meta en 48 niveles con gimmicks unicos.",
       "en": "Cooperative action puzzle game for 2-8 players. Get all the keys and reach the goal across 48 levels with unique gimmicks."
     },
     "download": {
-      "region": "",
-      "size": "",
-      "format": "",
-      "update": "",
-      "fw": "",
+      "region": "01004EA00DF70000",
+      "size": "100MB",
+      "format": "xci",
+      "update": "1.0.8",
+      "fw": "20.5.0",
       "languages": "Japonés, Inglés",
       "thanks": "",
       "mod": "",
-      "links": []
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/5h90hFM",
+          "color": "blue"
+        }
+      ]
     }
   },
   {
@@ -5593,25 +5606,33 @@
     "cooperativo": "Local y online",
     "multijugador": "Local y online",
     "color": "#4CAF50",
-    "cover": "",
+    "cover": "http://imgfz.com/i/jamZ6P7.png",
     "trailer": "4NDye1CEIo8",
     "screenshots": [
-      "https://img.youtube.com/vi/4NDye1CEIo8/mqdefault.jpg"
+      "https://cdn.mobygames.com/promos/20178003-pico-park-2-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/20178007-pico-park-2-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/20177975-pico-park-2-screenshot.jpg"
     ],
     "description": {
       "es": "PICO PARK regresa con nuevos niveles. Juega con 2-8 jugadores local o online en este juego de puzzle cooperativo con modo DARK incluido.",
       "en": "PICO PARK is back with all new levels. Play with 2-8 players locally or online in this co-op puzzle game with DARK mode included."
     },
     "download": {
-      "region": "",
-      "size": "",
-      "format": "",
-      "update": "",
-      "fw": "",
+      "region": "010035101E1CC000",
+      "size": "271MB",
+      "format": "xci",
+      "update": "1.1.6",
+      "fw": "20.4.0",
       "languages": "Ingles, Japones, Coreano, Chino",
       "thanks": "",
       "mod": "",
-      "links": []
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/mDGJ4N",
+          "color": "blue"
+        }
+      ]
     }
   },
   {
@@ -6499,7 +6520,7 @@
     "cooperativo": "No",
     "multijugador": "No",
     "color": "#7c5cff",
-    "cover": "http://imgfz.com/i/Qr4LglJ.png",
+    "cover": "http://imgfz.com/i/b1TkuGj.png",
     "trailer": "hnGj7BYKPUE",
     "screenshots": [
       "https://cdn.thegamesdb.net/images/original/screenshot/101643-2.jpg",
@@ -6512,23 +6533,18 @@
     },
     "download": {
       "region": "CUSA39420 - EUR",
-      "size": "4.05GB",
+      "size": "4.93GB",
       "format": "pkg",
-      "update": "1.05",
+      "update": "1.11",
       "fw": "5.05+",
       "languages": "Multi idioma",
-      "thanks": "Anonymous",
+      "thanks": "CyB1K",
       "mod": "",
       "links": [
         {
           "label": "Mediafire",
           "url": "https://ouo.io/2teN5ZY",
           "color": "blue"
-        },
-        {
-          "label": "Terabox",
-          "url": "https://ouo.io/01avgk",
-          "color": "white"
         }
       ]
     }
@@ -10870,9 +10886,9 @@
     },
     "download": {
       "region": "CUSA42879 - EUR",
-      "size": "20.7GB",
+      "size": "24.2GB",
       "format": "pkg",
-      "update": "1.0.2 - 5DLC",
+      "update": "1.22 - 7DLC",
       "fw": "5.05+",
       "languages": "Multi idioma",
       "thanks": "CyB1k",
@@ -11441,10 +11457,10 @@
     },
     "download": {
       "region": "0100C49025D3E000",
-      "size": "35GB",
+      "size": "40.3GB",
       "format": "xci",
-      "update": "v1.8d.6523+Comentaristas Es-Lat",
-      "fw": "23.0.0",
+      "update": "vv1.8f.2caf+Comentaristas Es-Lat",
+      "fw": "23.5.0",
       "languages": "Japonés, Inglés, Español, Francés, Alemán, Italiano, Neerlandés, Portugués, Ruso, Coreano, Chino",
       "thanks": "",
       "mod": "",
@@ -11529,9 +11545,9 @@
       "format": "xci",
       "update": "1.0.6 + DLC - Mod Español",
       "fw": "22.1.0",
-      "languages": "Inglés, Japonés",
+      "languages": "Inglés, Japonés, Mod Español",
       "thanks": "",
-      "mod": "Mod Español",
+      "mod": "",
       "links": [
         {
           "label": "Mediafire",
@@ -11567,10 +11583,10 @@
     },
     "download": {
       "region": "0100BA4026E94000",
-      "size": "3.48GB",
+      "size": "3.49GB",
       "format": "xci",
-      "update": "1.10+2dlc",
-      "fw": "23.0.0",
+      "update": "1.1.4+2dlc",
+      "fw": "23.5.0",
       "languages": "Inglés, Francés, Italiano, Alemán, Español, Portugués, Ruso, Japonés, Coreano, Chino",
       "thanks": "",
       "mod": "",
@@ -15412,7 +15428,7 @@
     "cooperativo": "Online",
     "multijugador": "Online",
     "color": "#f97316",
-    "cover": "https://cdn1.telesco.pe/file/oQ03b7wSGTsu32krQG8-2ZLrqSgOa_1L65jkeTh5G6xOjEBdS-wK4oOJ2mAad06aG4LMDhYMCTQ-Rg-6PvjDmwV4Fmm9Z3FxHC65Epb9OAsulNGMQkWs6ps1tkuFXX0ovn4BPstdPogxbFv1BWFL89AQwtJ1RCFW5WnT1acwsag22fr3uYmaS_uwdqz0R_o10ZFOQmia4kbUKSrX_jsWhddm3NTIAwUjSAYfeJqG2AmYZSMwxu7mz0dc-_cmcMSrPWfBi2B4rwgK9wfnLX9Vtfyr-pH8rBGt3WOXMHTa2OeBEV6CVdKii_izYs4QGtYgKTY0vGru0Dr94mTAndaJpg.jpg",
+    "cover": "https://cdn.thegamesdb.net/images/original/boxart/front/64258-1.jpg",
     "trailer": "PhKdNRqoras",
     "screenshots": [
       "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/729040/ss_ef109a2667cf7d690426e657ad3cc1990205aeea.1920x1080.jpg",
@@ -18119,6 +18135,636 @@
         {
           "label": "Mediafire",
           "url": "https://ouo.io/HqIrn5",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sonic-pico-park",
+    "console": "switch",
+    "title": "SONIC PICO PARK",
+    "genre": "Puzzle - Acción - Cooperativo",
+    "developer": "TECOPARK",
+    "publisher": "PICO PARK Inc.",
+    "year": 2026,
+    "rating": 78,
+    "players": "2-8",
+    "cooperativo": "Local y online",
+    "multijugador": "Local y online",
+    "color": "#2563eb",
+    "cover": "http://imgfz.com/i/9WQ7jux.jpeg",
+    "trailer": "H0UOggLIU84",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/b873b5df34856bedeb163a479f906a86a96b2feb/ss_b873b5df34856bedeb163a479f906a86a96b2feb.1920x1080.jpg?t=1794470411",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/76afafd85f0a81ce275bdfe2390e22a3ca598c4d/ss_76afafd85f0a81ce275bdfe2390e22a3ca598c4d.1920x1080.jpg?t=1794470411",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/f5ab1edac70b2b035efbe51d95ca06e6ea0e5a8c/ss_f5ab1edac70b2b035efbe51d95ca06e6ea0e5a8c.1920x1080.jpg?t=1794470411"
+    ],
+    "description": {
+      "es": "Crossover oficial entre SONIC y PICO PARK. Hasta 8 jugadores cooperan en local u online, con crossplay, para resolver puzzles y llegar a la meta. Incluye a Sonic, Tails, Knuckles, Amy, Shadow, Rouge, Silver, Blaze y más, con mecánicas como Spin Dash, anillos, loops y resortes. Incluye update 1.0.1a.",
+      "en": "Official crossover between SONIC and PICO PARK. Up to 8 players team up locally or online, with crossplay, to solve puzzles and reach the goal. Features Sonic, Tails, Knuckles, Amy, Shadow, Rouge, Silver, Blaze and more, with Spin Dash, rings, loops and springs. Includes update 1.0.1a."
+    },
+    "download": {
+      "region": "0100A1A029580000",
+      "size": "432MB",
+      "format": "xci",
+      "update": "1.0.1a",
+      "fw": "23.5.0",
+      "languages": "Japonés, Inglés, Portugués, Español, Francés, Alemán, Italiano, Ruso, Coreano, Chino simplificado, Chino tradicional, Tailandés, Polaco",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/2iI8gD",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pinball-fx",
+    "console": "switch",
+    "title": "Pinball FX",
+    "genre": "Pinball - Simulación",
+    "developer": "Zen Studios",
+    "publisher": "Zen Studios",
+    "year": 2023,
+    "rating": 74,
+    "players": "1-4",
+    "cooperativo": "No",
+    "multijugador": "Local",
+    "color": "#ef4444",
+    "cover": "https://i.postimg.cc/pXLnkzHN/Polish-20261204-112948121.png",
+    "trailer": "Xv2R8JuEAAU",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328760/ss_90287ee6270a7b4263fff8328963f767770defd9.1920x1080.jpg?t=1796389475",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328760/ss_3868b70fa1729c60ce6d5e30e53644ebb917c7cf.1920x1080.jpg?t=1796389475",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2328760/ss_939a33fd37d5e2a51658aee7be380380ae79f9ca.1920x1080.jpg?t=1796389475"
+    ],
+    "description": {
+      "es": "Simulador de pinball de Zen Studios con mesas inspiradas en grandes licencias y nuevas mesas que se añaden con el tiempo. Incluye modos para un jugador y multijugador local de hasta 4 jugadores. Incluye update 1.6.0.0 y 21 DLC.",
+      "en": "Zen Studios' pinball simulator with tables inspired by major licenses and new tables added over time. Includes single-player and local multiplayer for up to 4 players. Includes update 1.6.0.0 and 21 DLC."
+    },
+    "download": {
+      "region": "0100DA70186D4000",
+      "size": "9.64GB",
+      "format": "xci",
+      "update": "1.6.0.0+21DLC",
+      "fw": "23.0.0",
+      "languages": "Inglés, Español, Francés, Alemán, Italiano",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/h20YLS",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pinball-fx3",
+    "console": "switch",
+    "title": "Pinball FX3",
+    "genre": "Pinball - Simulación",
+    "developer": "Zen Studios",
+    "publisher": "Zen Studios",
+    "year": 2017,
+    "rating": 82,
+    "players": "1-4",
+    "cooperativo": "No",
+    "multijugador": "Local",
+    "color": "#a855f7",
+    "cover": "http://imgfz.com/i/FIJSxcD.jpeg",
+    "trailer": "9F80LO1fnoQ",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/442120/ss_c91140ba838b9d2ed28138824b60a7a629bd5c28.1920x1080.jpg?t=1782985617",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/442120/ss_3169b66383843f3331eb9756501fba2467f82b38.1920x1080.jpg?t=1782985617",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/442120/ss_8495fc9cf9cd125bee5a1df33b7f5d8251fd12a1.1920x1080.jpg?t=1782985617"
+    ],
+    "description": {
+      "es": "La gran plataforma de pinball de Zen Studios, con mesas oficiales, torneos, ligas y modos para un jugador y multijugador local de hasta 4 jugadores. Incluye update 1.0.11.1 y 21 DLC.",
+      "en": "Zen Studios' big pinball platform, with official tables, tournaments, leagues, and single-player and local multiplayer modes for up to 4 players. Includes update 1.0.11.1 and 21 DLC."
+    },
+    "download": {
+      "region": "0100DB7003828000",
+      "size": "3.63GB",
+      "format": "xci",
+      "update": "1.0.11.1+21DLC",
+      "fw": "22.5.0",
+      "languages": "Inglés, Español, Francés, Alemán, Italiano",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/FiSn7X",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tlozkwhd",
+    "console": "switch",
+    "title": "The Legend of Zelda: Skyward Sword HD",
+    "genre": "Acción - Aventura - RPG",
+    "developer": "Nintendo / Tantalus Media",
+    "publisher": "Nintendo",
+    "year": 2021,
+    "rating": 81,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7c5cff",
+    "cover": "http://imgfz.com/i/bJ4c3jf.png",
+    "trailer": "r7qozxgX4c8",
+    "screenshots": [
+      "https://cdn.thegamesdb.net/images/original/screenshot/82745-2.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/82745-3.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/82745-1.jpg"
+    ],
+    "description": {
+      "es": "Acompaña a Link en una aventura épica que revela los orígenes de la Espada Maestra y el comienzo de una antigua leyenda. Explora misteriosas tierras, resuelve ingeniosos acertijos, recorre peligrosas mazmorras y surca los cielos a lomos de tu ave Loftwing.",
+      "en": "Join Link on an epic adventure that reveals the origins of the Master Sword and the beginning of an ancient legend. Explore mysterious lands, solve clever puzzles, traverse dangerous dungeons and soar through the skies on your Loftwing."
+    },
+    "download": {
+      "region": "01002DA013484000",
+      "size": "7.11GB",
+      "format": "xci",
+      "update": "1.0.1",
+      "fw": "12.1.0",
+      "languages": "Japonés, Inglés, Francés, Alemán, Italiano, Español, Coreano, Neerlandés, Ruso, Chino",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/2PlFGq",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nba-2k19",
+    "console": "switch",
+    "title": "NBA 2K19",
+    "genre": "Deportes - Baloncesto - Simulación",
+    "developer": "Visual Concepts",
+    "publisher": "2K Games",
+    "year": 2018,
+    "rating": 82,
+    "players": "1-10",
+    "cooperativo": "Sí",
+    "multijugador": "Local y online",
+    "color": "#1d428a",
+    "cover": "https://imgfz.com/i/6UYdsZO.jpeg",
+    "trailer": "BnkNEbZHHBg",
+    "screenshots": [
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/ncom/en_US/games/switch/n/nba-2k19-switch/screenshot-gallery/screenshot01?v=2021111921",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/ncom/en_US/games/switch/n/nba-2k19-switch/screenshot-gallery/screenshot02?v=2021111921",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/ncom/en_US/games/switch/n/nba-2k19-switch/screenshot-gallery/screenshot03?v=2021111921"
+    ],
+    "description": {
+      "es": "NBA 2K celebra 20 años redefiniendo los videojuegos de deportes, con gráficos y jugabilidad de primer nivel, modos de juego innovadores y un inmersivo «Neighborhood» de mundo abierto. NBA 2K19 sigue superando límites y acerca la emoción y la cultura del baloncesto real a tu Nintendo Switch.",
+      "en": "NBA 2K celebrates 20 years of redefining what sports gaming can be, from best in class graphics and gameplay to groundbreaking game modes and an immersive open-world Neighborhood. NBA 2K19 continues to push limits as it brings gaming one step closer to real-life basketball excitement and culture."
+    },
+    "download": {
+      "region": "01001FF00B544000",
+      "size": "32.6GB",
+      "format": "xci",
+      "update": "1.07",
+      "fw": "7.0.1",
+      "languages": "Japonés, Francés, Alemán, Italiano, Español, Coreano, Chino, Inglés",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/e4knz4",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pizza-tower",
+    "console": "switch",
+    "title": "Pizza Tower",
+    "genre": "Plataformas - Acción",
+    "developer": "Tour De Pizza",
+    "publisher": "Tour De Pizza",
+    "year": 2024,
+    "rating": 89,
+    "players": "1-2",
+    "cooperativo": "Sí",
+    "multijugador": "Local",
+    "color": "#e8a33d",
+    "cover": "https://imgfz.com/i/a9MhuS1.jpeg",
+    "trailer": "xGR6S3VjiiA",
+    "screenshots": [
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000074087/d8ce54cdd3cac3001fd734b25f0a150439e6aa0b3274b622cffde86557053edf",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000074087/3037c260337c2bfda8ffc3480a8d1e16e85f45ba733592c3a905d67a54860f80",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000074087/87b8f935b2210283f42afd394d82781044602265421a701a29c1a9f28cfc1f91"
+    ],
+    "description": {
+      "es": "Peppino Spaghetti, un chef de pizza italiano sorprendentemente ágil, debe ascender por la Torre Pizza y destruirla para salvar su restaurante. Corre, salta y aplasta enemigos a toda velocidad mientras reúnes ingredientes, descubres secretos y escapas de cada nivel antes de que se agote el tiempo. Un plataformas frenético con un estilo visual y una banda sonora totalmente desquiciados.",
+      "en": "Peppino Spaghetti, a surprisingly agile Italian pizza chef, must climb the Pizza Tower and destroy it to save his restaurant. Race, jump and smash enemies at breakneck speed while collecting toppings, discovering secrets and escaping each level before time runs out. A frantic platformer with wildly chaotic visuals and soundtrack."
+    },
+    "download": {
+      "region": "01006C601C5EC000",
+      "size": "1.10GB",
+      "format": "xci",
+      "update": "1.0.3",
+      "fw": "21.2.0",
+      "languages": "Japonés, Inglés, Español, Español latinoamericano, Francés, Alemán, Italiano, Coreano, Ruso, Chino simplificado, Chino tradicional, Portugués brasileño",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/QSgCOAg",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "one-piece-grand-gourmet",
+    "console": "switch",
+    "title": "ONE PIECE: Grand Gourmet",
+    "genre": "Simulación - Gestión - Cocina",
+    "developer": "Kairosoft",
+    "publisher": "Bandai Namco Entertainment",
+    "year": 2026,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#e63946",
+    "cover": "https://imgfz.com/i/9HV4PCL.jpeg",
+    "trailer": "edAMkuubjuI",
+    "screenshots": [
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000110965/dce6583ffcc70588f9ab35d96e36672f267b25147084a0f1701a58919ef9613a",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000110965/c7a9dfda9cc4277c016ca153b310e5e637ced177f2f3d491483c5c8305aa9f06",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000110965/781b57f19e3a18dfe0ff920bc67d9dbb8a7c8701588e47abb28127d4667b4125"
+    ],
+    "description": {
+      "es": "Únete a la tripulación de los Sombrero de Paja y convierte la segunda sede del restaurante flotante Baratie en el mejor del mar. Como nuevo miembro del personal, crea platos inspirados en los personajes, diseña el interior con más de 200 objetos y atiende a más de 400 personajes de ONE PIECE en un divertido simulador de gestión culinaria.",
+      "en": "Join the Straw Hat Crew and turn the second location of the floating Baratie restaurant into the greatest on the seas. As a new staff member, create dishes inspired by the characters, design the interior with over 200 items and serve more than 400 ONE PIECE characters in a fun restaurant management sim."
+    },
+    "download": {
+      "region": "01008BF025F34000",
+      "size": "335MB",
+      "format": "xci",
+      "update": "1.0.4",
+      "fw": "23.0.1",
+      "languages": "Japonés, Inglés, Español, Español latinoamericano, Francés, Alemán, Italiano, Coreano, Chino simplificado, Chino tradicional, Portugués brasileño, Tailandés",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/rpl8yq",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rubber-bandits",
+    "console": "switch",
+    "title": "Rubber Bandits",
+    "genre": "Acción - Fiesta - Multijugador",
+    "developer": "Flashbulb Games",
+    "publisher": "Flashbulb",
+    "year": 2023,
+    "rating": 72,
+    "players": "1-4",
+    "cooperativo": "Sí",
+    "multijugador": "Local y online",
+    "color": "#ffcc00",
+    "cover": "https://imgfz.com/i/uSAKrGT.jpeg",
+    "trailer": "PWhC2z4WXd4",
+    "screenshots": [
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000053648/f9ccab4e905029d899daa08a047bd08073c972dfc3854ca96a2a6551b7655616",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000053648/e13790dd0cb6ae4262fdf79f4d80339d3fd6341c1c344b2d254480ff830ba2e5",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000053648/4e9d8ad29952ad6720b3d8037ce8fe7e58e490e7dff099a3b0d9d7cb4192352c"
+    ],
+    "description": {
+      "es": "Rubber Bandits lanza a 1-4 jugadores a un alocado brawler de fiesta en el que robar, destrozar y saquear todo el dinero posible. Enfréntate a otros bandidos con armas absurdas, esquiva trampas mortales, escapa de la policía y personaliza a tu criminal en niveles totalmente destructibles, con juego local y online.",
+      "en": "Rubber Bandits throws 1-4 players into a wild party brawler where you steal, smash and scavenge as much cash as possible. Fight rival bandits with wacky weapons, dodge deadly traps, escape the cops and customize your criminal across fully destructible levels, with local and online play."
+    },
+    "download": {
+      "region": "010060801843A000",
+      "size": "1.79GB",
+      "format": "xci",
+      "update": "1.9.0.32010+3dlc",
+      "fw": "18.0.0",
+      "languages": "Japonés, Inglés, Español, Francés, Francés canadiense, Alemán, Italiano, Coreano, Ruso, Chino simplificado, Chino tradicional, Portugués brasileño",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/rIlS0h",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dragon-quest-monsters-the-withered-world",
+    "console": "switch",
+    "title": "DRAGON QUEST MONSTERS: The Withered World",
+    "genre": "RPG - Aventura - Monstruos",
+    "developer": "Tose / Square Enix",
+    "publisher": "Square Enix",
+    "year": 2026,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "Online",
+    "color": "#6a4c93",
+    "cover": "https://imgfz.com/i/6x73Mej.jpeg",
+    "trailer": "zleb0Lfrp2w",
+    "screenshots": [
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000092408/f6e32eda5704cffd30391f4ac50aa3475ddb7945ea7283da0a398ab2890869ac",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000092408/57d3141a34a61c1bee4c6c3759467cf9240c4c8fab8e1d79fab7a7ecd461cc5b",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000092408/9765f53e31323584743a2a42d3e39337ff9a3395fe442aa73713f65b63368ff0"
+    ],
+    "description": {
+      "es": "Conviértete en un domador de monstruos junto a Bianca y Nera y recorre un mundo lleno de maravillas. Hazte amigo de monstruos de toda la saga DRAGON QUEST, entrénalos, combínalos mediante síntesis para crear criaturas más poderosas y forma tu equipo ideal para combatir contra domadores de todo el mundo.",
+      "en": "Become a monster wrangler alongside Bianca and Nera and explore a world full of wonder. Befriend monsters from across the DRAGON QUEST series, raise them, synthesize them to create even stronger creatures and build your ideal party to battle monster wranglers around the world."
+    },
+    "download": {
+      "region": "01000F1021FB0000",
+      "size": "5.48GB",
+      "format": "xci",
+      "update": "1.0.1+20dlc",
+      "fw": "23.0.1",
+      "languages": "Japonés, Inglés, Francés, Alemán, Italiano, Español, Coreano, Chino simplificado, Chino tradicional",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/Wl245Y",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hollow-knight-silksong-switch",
+    "console": "switch",
+    "title": "Hollow Knight: Silksong",
+    "genre": "Metroidvania - Acción - Plataformas",
+    "developer": "Team Cherry",
+    "publisher": "Team Cherry",
+    "year": 2025,
+    "rating": 91,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7c5cff",
+    "cover": "https://imgfz.com/i/thEuIZb.jpeg",
+    "trailer": "6XGeJwsUP9c",
+    "screenshots": [
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000020840/8555f3029e7e4db8f6fdea453721c63f88155650a9e9d13bc2fec9985ce363e1",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000020840/deeb8d4b03eb16fca0602e7ddca5e8094fd88cd5cb40cea469706c8a530a2a5b",
+      "https://assets.nintendo.com/image/upload/c_limit,f_auto,q_auto,w_1920/store/software/switch/70010000020840/5d202566740a4f411d7de7cab57a52ddff0cd41234a71426bdc12ff1d46fc0f1"
+    ],
+    "description": {
+      "es": "La esperada secuela de Hollow Knight. Encarna a Hornet y asciende por el reino caído de Pharloom, un mundo de grutas musgosas, ciudades doradas y páramos brumosos. Descubre nuevos poderes, enfréntate a auténticas hordas de insectos y bestias, crea herramientas devastadoras y desvela los secretos ligados a tu naturaleza y a tu pasado en una aventura de acción y exploración de estilo metroidvania.",
+      "en": "The highly anticipated sequel to Hollow Knight. Play as Hornet and ascend through the fallen kingdom of Pharloom, a world of mossy grottos, gilded cities and misted moors. Discover new powers, battle vast hordes of bugs and beasts, craft deadly tools and uncover secrets tied to your nature and your past in a metroidvania action-adventure."
+    },
+    "download": {
+      "region": "010013C00E930000",
+      "size": "3.89GB",
+      "format": "xci",
+      "update": "1.1.33182",
+      "fw": "23.5.0",
+      "languages": "Japonés, Inglés, Español, Francés, Alemán, Italiano, Coreano, Ruso, Chino simplificado, Portugués brasileño",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/fAskTW",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-forest-ps4",
+    "console": "ps4",
+    "title": "The Forest",
+    "genre": "Supervivencia - Terror - Mundo abierto",
+    "developer": "Endnight Games",
+    "publisher": "Endnight Games",
+    "year": 2018,
+    "rating": 78,
+    "players": "1",
+    "cooperativo": "Sí",
+    "multijugador": "Online",
+    "color": "#2d4a22",
+    "cover": "https://imgfz.com/i/WwVOp4U.jpeg",
+    "trailer": "IA0Im3j-wf4",
+    "screenshots": [
+      "https://cdn.mobygames.com/screenshots/10513880-the-forest-windows-title-screen.jpg",
+      "https://cdn.mobygames.com/screenshots/10515841-the-forest-windows-the-survival-guide.jpg",
+      "https://cdn.mobygames.com/screenshots/10515391-the-forest-windows-thats-just-a-bit-disturbing.jpg"
+    ],
+    "description": {
+      "es": "Tras un accidente aéreo, despiertas en una península boscosa llena de mutantes caníbales. Construye refugios, explora cuevas, busca suministros y lucha por sobrevivir en un mundo abierto donde cada noche es más peligrosa. Juega solo o en cooperativo online mientras descubres los oscuros secretos de la isla.",
+      "en": "After a plane crash, you awaken on a forested peninsula inhabited by cannibal mutants. Build shelters, explore caves, scavenge supplies and fight to survive in an open world where each night grows more dangerous. Play alone or online co-op while uncovering the island’s dark secrets."
+    },
+    "download": {
+      "region": "CUSA12398 - EUR",
+      "size": "3.11GB",
+      "format": "pkg",
+      "update": "1.15",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Opoisso893/Golemnight",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/XQN5p8n",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "soulcalibur-vi-ps4",
+    "console": "ps4",
+    "title": "SOULCALIBUR VI",
+    "genre": "Lucha - Acción",
+    "developer": "Project Soul / Bandai Namco Studios",
+    "publisher": "Bandai Namco Entertainment",
+    "year": 2018,
+    "rating": 81,
+    "players": "1-2",
+    "cooperativo": "No",
+    "multijugador": "Local y online",
+    "color": "#8b0000",
+    "cover": "https://imgfz.com/i/j1MKwBm.jpeg",
+    "trailer": "m1sdAmSq4vs",
+    "screenshots": [
+      "https://cdn.mobygames.com/promos/6495530-soulcalibur-vi-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/6078236-soulcalibur-vi-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/6078233-soulcalibur-vi-screenshot.jpg"
+    ],
+    "description": {
+      "es": "El regreso de la legendaria saga de lucha con armas. SOULCALIBUR VI celebra el 20.º aniversario con un espectacular sistema de combate, el modo Historia: Soul Chronicle y el nuevo modo Reversal Edge. Enfréntate a grandes guerreros como Mitsurugi, Ivy, Sophitia y más en batallas llenas de estilo y precisión.",
+      "en": "The legendary weapon-based fighting series returns. SOULCALIBUR VI celebrates its 20th anniversary with a spectacular combat system, the Soul Chronicle story mode and the new Reversal Edge mechanic. Face iconic warriors like Mitsurugi, Ivy, Sophitia and more in stylish, precise battles."
+    },
+    "download": {
+      "region": "CUSA09903 - USA",
+      "size": "17.6GB",
+      "format": "pkg",
+      "update": "2.31 - 14DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "CyB1K",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/vhyY4y",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "peaceful-bug-catching-story",
+    "console": "switch",
+    "title": "Peaceful Bug Catching Story",
+    "genre": "Aventura - Simulación - Colección",
+    "developer": "SAT-BOX",
+    "publisher": "SAT-BOX",
+    "year": 2026,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7c5cff",
+    "cover": "http://imgfz.com/i/SvERj56.png",
+    "trailer": "cYKbt0u0JIQ",
+    "screenshots": [
+      "http://imgfz.com/i/4kVonvl.jpeg",
+      "http://imgfz.com/i/Jga3XRH.jpeg",
+      "http://imgfz.com/i/PQMnqT5.jpeg"
+    ],
+    "description": {
+      "es": "Disfruta de una tranquila aventura dedicada a la captura y colección de insectos. Explora bosques, ríos y diferentes entornos naturales en busca de especies comunes, raras y legendarias",
+      "en": "Enjoy a peaceful adventure dedicated to capturing and collecting insects. Explore forests, rivers, and diverse natural environments in search of common, rare, and legendary species."
+    },
+    "download": {
+      "region": "010053C028C5C000",
+      "size": "404MB",
+      "format": "xci",
+      "update": "1.0.2+DLC",
+      "fw": "22.5.0",
+      "languages": "Inglés, Japonés , Mod Español",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/ZUOlqF",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "metroid-prime-2-echoes-port",
+    "console": "switch",
+    "title": "Metroid Prime 2 Echoes (Port)",
+    "genre": "Acción - Aventura - Metroidvania",
+    "developer": "FurryLilManChild",
+    "publisher": "FurryLilManChild",
+    "year": 2026,
+    "rating": 92,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7c5cff",
+    "cover": "http://imgfz.com/i/gaGhZmr.png",
+    "trailer": "saD5k_8i4Bs",
+    "screenshots": [
+      "https://cdn.mobygames.com/screenshots/15736638-metroid-prime-2-echoes-gamecube-there-are-many-vast-locations-to.png",
+      "https://cdn.mobygames.com/screenshots/15736548-metroid-prime-2-echoes-gamecube-samus-downloads-some-map-data.png",
+      "https://cdn.mobygames.com/screenshots/15736632-metroid-prime-2-echoes-gamecube-fighting-a-space-pirate.png"
+    ],
+    "description": {
+      "es": "Acompaña a Samus Aran en una peligrosa misión en el planeta Aether, donde una misteriosa dimensión oscura amenaza con consumirlo todo.",
+      "en": "Join Samus Aran on a dangerous mission to the planet Aether, where a mysterious dark dimension threatens to consume everything."
+    },
+    "download": {
+      "region": "",
+      "size": "1.23GB",
+      "format": "nro",
+      "update": "",
+      "fw": "22.5.0",
+      "languages": "Español, inglés",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/vYaV4t",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "professor-layton-and-the-new-world-of-steam",
+    "console": "switch",
+    "title": "Professor Layton and the New World of Steam",
+    "genre": "Aventura – Rompecabezas – Misterio",
+    "developer": "LEVEL-5",
+    "publisher": "LEVEL-5",
+    "year": 2026,
+    "rating": 0,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7c5cff",
+    "cover": "http://imgfz.com/i/oqaWGCn.png",
+    "trailer": "NAxKrussGB4",
+    "screenshots": [
+      "https://cdn.mobygames.com/promos/46390884-professor-layton-and-the-new-world-of-steam-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/46390903-professor-layton-and-the-new-world-of-steam-screenshot.jpg",
+      "https://cdn.mobygames.com/promos/46390877-professor-layton-and-the-new-world-of-steam-screenshot.jpg"
+    ],
+    "description": {
+      "es": "Acompaña al profesor Layton y a Luke en una nueva aventura llena de misterios y desafiantes acertijos. Explora Steam Bison, una ciudad estadounidense impulsada por la tecnología de vapor",
+      "en": "Join Professor Layton and Luke on a new adventure filled with mysteries and challenging puzzles. Explore Steam Bison, an American city powered by steam technology"
+    },
+    "download": {
+      "region": "01007E301AA90000",
+      "size": "10.5GB",
+      "format": "xci",
+      "update": "1.0.1",
+      "fw": "23.5.0",
+      "languages": "Japonés, Inglés, Español, Francés, Alemán, Italiano, Coreano, Chino",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/Mh0tFZO",
           "color": "blue"
         }
       ]
