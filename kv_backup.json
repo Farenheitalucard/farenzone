@@ -18769,5 +18769,337 @@
         }
       ]
     }
+  },
+  {
+    "id": "cookie-cutter-ps5",
+    "console": "ps5",
+    "title": "Cookie Cutter: Overkill Edition",
+    "genre": "Metroidvania - Acción - Plataformas",
+    "developer": "Subcult Joint",
+    "publisher": "Rogue Games",
+    "year": 2023,
+    "rating": 78,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#e11d48",
+    "cover": "http://imgfz.com/i/d0tVBYF.png",
+    "trailer": "Meu8ClgKwgc",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1924430/6767469bf3ae644bef8abd30ed78424e89096638/ss_6767469bf3ae644bef8abd30ed78424e89096638.1920x1080.jpg?t=1760720984",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1924430/bbbf55713816834514ce0839576000020fc19530/ss_bbbf55713816834514ce0839576000020fc19530.1920x1080.jpg?t=1760720984",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1924430/4f053431822ad26a60df35eaae78f5e3a77a39f2/ss_4f053431822ad26a60df35eaae78f5e3a77a39f2.1920x1080.jpg?t=1760720984"
+    ],
+    "description": {
+      "es": "Cookie Cutter es un metroidvania sangriento y estilizado donde Cherry, un androide rebelde, destroza enemigos en un mundo distópico para rescatar a su creadora.",
+      "en": "Cookie Cutter is a bloody, stylish metroidvania where Cherry, a rebellious android, tears through enemies in a dystopian world to save her creator."
+    },
+    "download": {
+      "region": "PPSA12567 - USA",
+      "size": "1.31GB",
+      "format": "pkg",
+      "update": "1.000.0061",
+      "fw": "7.00+",
+      "languages": "Multi idioma",
+      "thanks": "D0ng3r - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/WD8b8rY",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dragon-ball-sparking-zero-ps5",
+    "console": "ps5",
+    "title": "Dragon Ball: Sparking! ZERO",
+    "genre": "Lucha - Acción - Anime",
+    "developer": "Spike Chunsoft",
+    "publisher": "Bandai Namco Entertainment",
+    "year": 2024,
+    "rating": 82,
+    "players": "1-2",
+    "cooperativo": "No",
+    "multijugador": "Local y online",
+    "color": "#f59e0b",
+    "cover": "https://i.postimg.cc/15RX8Fxp/Polish-20261220-135722117.png",
+    "trailer": "XTvBSY0YMyg",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/ss_11942c933c595bf0188d5ee22f6f6a7ed3cdf7d9.1920x1080.jpg?t=1785726916",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/ss_edf6973923cb0d2ad72acecc014262a6de55a608.1920x1080.jpg?t=1785726916",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/ss_f4ec953421c54bf74bdca77ceed361ad7b509858.1920x1080.jpg?t=1785726916"
+    ],
+    "description": {
+      "es": "DRAGON BALL: Sparking! ZERO eleva los combates de la saga Budokai Tenkaichi con batallas espectaculares, un enorme elenco de personajes y acción 3D a gran escala.",
+      "en": "DRAGON BALL: Sparking! ZERO takes the legendary Budokai Tenkaichi gameplay to new heights with spectacular battles, a massive roster, and large-scale 3D action."
+    },
+    "download": {
+      "region": "PPSA15210 - EUR",
+      "size": "33.3GB",
+      "format": "pkg",
+      "update": "v03.000.005+dlc",
+      "fw": "4.00+",
+      "languages": "Multi idioma",
+      "thanks": "Pippo",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/fMW46z",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "silent-hill-2-ps5",
+    "console": "ps5",
+    "title": "Silent Hill 2",
+    "genre": "Terror - Survival Horror - Acción",
+    "developer": "Bloober Team",
+    "publisher": "Konami",
+    "year": 2024,
+    "rating": 93,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#6b7280",
+    "cover": "http://imgfz.com/i/bQYq8lR.png",
+    "trailer": "pyC_qiW_4ZY",
+    "screenshots": [
+      "https://cdn.thegamesdb.net/images/original/screenshot/105518-1.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/105518-5.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/105518-7.jpg"
+    ],
+    "description": {
+      "es": "Remake de Silent Hill 2. James Sunderland regresa al misterioso pueblo de Silent Hill tras recibir una carta de su esposa fallecida, enfrentándose a horrores psicológicos y criaturas inquietantes.",
+      "en": "Remake of Silent Hill 2. James Sunderland returns to the mysterious town of Silent Hill after receiving a letter from his deceased wife, facing psychological horrors and disturbing creatures."
+    },
+    "download": {
+      "region": "PPSA08709 - EUR",
+      "size": "48GB",
+      "format": "pkg",
+      "update": "1.006.000",
+      "fw": "9.00",
+      "languages": "Multi idioma (Mod Latino)",
+      "thanks": "Steven Castro",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/1V9rXxU",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rayman-legends-retold-ps5",
+    "console": "ps5",
+    "title": "Rayman Legends Retold",
+    "genre": "Plataformas - Aventura",
+    "developer": "Ubisoft Montpellier",
+    "publisher": "Ubisoft",
+    "year": 2013,
+    "rating": 90,
+    "players": "1-4",
+    "cooperativo": "Local",
+    "multijugador": "Local",
+    "color": "#22c55e",
+    "cover": "http://imgfz.com/i/tQZLj6S.png",
+    "trailer": "yMIKs1PKrEM",
+    "screenshots": [
+      "https://cdn.thegamesdb.net/images/original/screenshot/140738-1.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/140738-2.jpg",
+      "https://cdn.mobygames.com/promos/35852795-rayman-legends-retold-screenshot.jpg"
+    ],
+    "description": {
+      "es": "Rayman Legends reúne a Rayman y sus amigos en una aventura de plataformas llena de creatividad, niveles musicales y acción cooperativa.",
+      "en": "Rayman Legends brings Rayman and friends together in a creative platforming adventure packed with musical levels and co-op action."
+    },
+    "download": {
+      "region": "PPSA34056 - EUR",
+      "size": "21.6GB",
+      "format": "pkg",
+      "update": "01.000.000 - 7DLC",
+      "fw": "4.00+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Pippo26442999 - DUPLEX",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/sgLP1cH",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mandragora-whispers-of-the-witch-tree-ps5",
+    "console": "ps5",
+    "title": "Mandragora: Whispers of the Witch Tree",
+    "genre": "Action RPG - Soulslike - Metroidvania",
+    "developer": "Primal Game Studio",
+    "publisher": "Knights Peak",
+    "year": 2025,
+    "rating": 80,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7c3aed",
+    "cover": "http://imgfz.com/i/K7seVOc.png",
+    "trailer": "5s6IsGJsozE",
+    "screenshots": [],
+    "description": {
+      "es": "Un action RPG oscuro en un mundo de fantasía decadente. Crea tu Inquisidor, domina clases y habilidades, y enfréntate a monstruos y brujas en combates desafiantes.",
+      "en": "A dark action RPG set in a decaying fantasy world. Build your Inquisitor, master classes and skills, and face monsters and witches in challenging combat."
+    },
+    "download": {
+      "region": "PPSA06960 - EUR",
+      "size": "13.6GB",
+      "format": "pkg",
+      "update": "01.006.002",
+      "fw": "5.00+",
+      "languages": "Multi idioma",
+      "thanks": "DLPS Team - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/BJ43UHk",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-invincible-switch",
+    "console": "switch",
+    "title": "The Invincible",
+    "genre": "Aventura - Ciencia ficción - Narrativa",
+    "developer": "Starward Industries",
+    "publisher": "11 bit studios",
+    "year": 2023,
+    "rating": 77,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#c2410c",
+    "cover": "http://imgfz.com/i/pBnDvaw.jpeg",
+    "trailer": "iY1avQjPT6Q",
+    "screenshots": [
+      "https://cdn.thegamesdb.net/images/original/screenshot/124898-3.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/124898-7.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/124898-10.jpg"
+    ],
+    "description": {
+      "es": "Aventura narrativa de ciencia ficción retrofuturista. Eres la astrobióloga Yasna, atrapada en Regis III, un planeta hostil donde debes buscar a tu tripulación y descubrir un misterio que desafía la lógica humana.",
+      "en": "A retrofuturistic sci-fi narrative adventure. You play as astrobiologist Yasna, stranded on the hostile planet Regis III, searching for your crew and uncovering a mystery beyond human comprehension."
+    },
+    "download": {
+      "region": "01001C70249B8000",
+      "size": "6.11GB",
+      "format": "nsp",
+      "update": "",
+      "fw": "22.5.0",
+      "languages": "Japonés, Inglés, Portugués, Español, Francés, Alemán, Ruso, Polaco, Chino",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/388k77",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-vanishing-of-ethan-carter-switch",
+    "console": "switch",
+    "title": "The Vanishing of Ethan Carter",
+    "genre": "Aventura - Misterio - Narrativa",
+    "developer": "The Astronauts",
+    "publisher": "The Astronauts",
+    "year": 2014,
+    "rating": 82,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#92400e",
+    "cover": "http://imgfz.com/i/4nWhSeR.jpeg",
+    "trailer": "Zo8izdq7638",
+    "screenshots": [
+      "https://cdn.thegamesdb.net/images/original/screenshot/22949-1.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/22949-2.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/22949-7.jpg"
+    ],
+    "description": {
+      "es": "Misterio en primera persona centrado en la exploración. Como el detective Paul Prospero, investigas la desaparición de Ethan Carter en Red Creek Valley y reconstruyes los eventos de un oscuro crimen.",
+      "en": "A first-person mystery focused on exploration. As detective Paul Prospero, you investigate Ethan Carter's disappearance in Red Creek Valley and piece together the events of a dark crime."
+    },
+    "download": {
+      "region": "0100BCF00E970000",
+      "size": "2.19GB",
+      "format": "xci",
+      "update": "1.0.1",
+      "fw": "8.1.0",
+      "languages": "Inglés, Español, Francés, Alemán, Italiano",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/d89Jze",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-long-dark-switch",
+    "console": "switch",
+    "title": "The Long Dark",
+    "genre": "Supervivencia - Exploración - Aventura",
+    "developer": "Hinterland Studio",
+    "publisher": "Hinterland Studio",
+    "year": 2017,
+    "rating": 85,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#1e3a5f",
+    "cover": "http://imgfz.com/i/GiKTxP1.jpeg",
+    "trailer": "V5ytwWofaqY",
+    "screenshots": [
+      "https://cdn.thegamesdb.net/images/original/screenshot/23617-1.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/23617-8.jpg",
+      "https://cdn.thegamesdb.net/images/original/screenshot/23617-2.jpg"
+    ],
+    "description": {
+      "es": "Experiencia de supervivencia en primera persona ambientada en el norte de Canadá tras un desastre geomagnético. Explora, busca recursos y sobrevive al frío, la fauna y los elementos.",
+      "en": "A first-person survival experience set in the Canadian wilderness after a geomagnetic disaster. Explore, scavenge, and survive the cold, wildlife, and the elements."
+    },
+    "download": {
+      "region": "01007A700A87C000",
+      "size": "22.6GB",
+      "format": "xci",
+      "update": "2.56.182347+dlc",
+      "fw": "22.5.0",
+      "languages": "Japonés, Inglés, Francés, Portugués, Español, Alemán, Italiano, Neerlandés, Ruso, Coreano, Chino simplificado, Chino tradicional",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/d9HO7C",
+          "color": "blue"
+        }
+      ]
+    }
   }
 ]
