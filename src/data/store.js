@@ -51,6 +51,12 @@ export function searchGames(list, query) {
   )
 }
 
+function mergeSeedGames(apiGames) {
+  const byId = new Set(apiGames.map((g) => g && g.id))
+  const missing = seedGames.filter((g) => g && g.id && !byId.has(g.id))
+  return missing.length ? [...apiGames, ...missing] : apiGames
+}
+
 export async function loadGamesFromApi() {
   try {
     const res = await fetch('/api/games')
@@ -62,7 +68,7 @@ export async function loadGamesFromApi() {
     }
     const data = await res.json()
     if (Array.isArray(data.games) && data.games.length) {
-      setGames(data.games)
+      setGames(mergeSeedGames(data.games))
     } else {
       current = seedGames
       loaded = true

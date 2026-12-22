@@ -24,6 +24,16 @@ const DEFAULT_CONSOLES = [
     active: true,
   },
   {
+    id: 'ps5',
+    name: 'PS5',
+    fullName: 'PlayStation 5',
+    color: '#1f4ea8',
+    gradient: 'linear-gradient(135deg, #4d7bd6 0%, #163a7a 100%)',
+    image: '',
+    icon: '/logos/playstation.svg',
+    active: true,
+  },
+  {
     id: 'ps3',
     name: 'PS3',
     fullName: 'PlayStation 3',

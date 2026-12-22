@@ -8,7 +8,7 @@ const DEFAULT_ELEMENTS = [
   { id: 'donate', type: 'social', name: 'Donar', url: '', icon: 'heart', visible: true, order: 2 },
   { id: 'search', type: 'search', name: 'Buscar', visible: true, order: 3 },
   { id: 'home', type: 'nav', name: 'Inicio', url: '/', visible: true, order: 4 },
-  { id: 'consoles', type: 'consoles', name: 'Consolas', visible: true, order: 5, mainIds: ['switch', 'ps4', 'ps3', 'xbox360'] },
+  { id: 'consoles', type: 'consoles', name: 'Consolas', visible: true, order: 5, mainIds: ['switch', 'ps4', 'ps5', 'xbox360'] },
   { id: 'menu', type: 'menu', name: '\u2630', visible: true, order: 6 },
   { id: 'admin', type: 'admin', name: 'Panel', visible: true, order: 7 },
   { id: 'theme', type: 'theme', name: 'Tema', visible: true, order: 8 },

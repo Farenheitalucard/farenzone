@@ -63,10 +63,10 @@ export function Navbar() {
   function renderElement(el) {
     if (el.visible === false) return null
 
-    const mainConsoles = consoles.filter((c) => {
-      const mainIds = el.type === 'consoles' ? (el.mainIds || ['switch', 'ps4', 'ps3', 'xbox360']) : []
-      return mainIds.includes(c.id)
-    })
+    const mainIds = el.type === 'consoles' ? (el.mainIds || ['switch', 'ps4', 'ps5', 'xbox360']) : []
+    const mainConsoles = mainIds
+      .map((id) => consoles.find((c) => c.id === id))
+      .filter(Boolean)
 
     switch (el.type) {
       case 'social': {

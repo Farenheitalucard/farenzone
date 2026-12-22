@@ -23,6 +23,16 @@ export const defaultConsoles = [
     active: true,
   },
   {
+    id: 'ps5',
+    name: 'PS5',
+    fullName: 'PlayStation 5',
+    color: '#1f4ea8',
+    gradient: 'linear-gradient(135deg, #4d7bd6 0%, #163a7a 100%)',
+    image: '',
+    icon: '/logos/playstation.svg',
+    active: true,
+  },
+  {
     id: 'ps3',
     name: 'PS3',
     fullName: 'PlayStation 3',
@@ -72,7 +82,18 @@ export async function loadConsolesFromApi() {
     if (!res.ok) return
     const data = await res.json()
     if (Array.isArray(data.consoles) && data.consoles.length) {
-      setConsoles(data.consoles)
+      const list = [...data.consoles]
+      for (const def of defaultConsoles) {
+        if (!list.some((c) => c.id === def.id)) {
+          if (def.id === 'ps5') {
+            const i = list.findIndex((c) => c.id === 'ps4')
+            list.splice(i >= 0 ? i + 1 : list.length, 0, def)
+          } else {
+            list.push(def)
+          }
+        }
+      }
+      setConsoles(list)
     }
   } catch {
     /* keep defaults */
