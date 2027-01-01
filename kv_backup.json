@@ -1053,6 +1053,11 @@
       "mod": "",
       "links": [
         {
+          "label": "Gofile",
+          "url": "https://ouo.io/1G05ij",
+          "color": "brown"
+        },
+        {
           "label": "Mediafire",
           "url": "https://ouo.io/oYFNOMf",
           "color": "blue"
@@ -5623,7 +5628,7 @@
       "format": "xci",
       "update": "1.1.6",
       "fw": "20.4.0",
-      "languages": "Ingles, Japones, Coreano, Chino",
+      "languages": "Japonés, Inglés, Español, Francés, Alemán, Italiano, Coreano, Chino",
       "thanks": "",
       "mod": "",
       "links": [
@@ -6520,7 +6525,7 @@
     "cooperativo": "No",
     "multijugador": "No",
     "color": "#7c5cff",
-    "cover": "http://imgfz.com/i/b1TkuGj.png",
+    "cover": "http://imgfz.com/i/WUTeZ4b.png",
     "trailer": "hnGj7BYKPUE",
     "screenshots": [
       "https://cdn.thegamesdb.net/images/original/screenshot/101643-2.jpg",
@@ -15631,7 +15636,7 @@
       "region": "CUSA27237 - USA",
       "size": "5.37GB",
       "format": "pkg",
-      "update": "1.08",
+      "update": "1.08 - DLC",
       "fw": "9.00+",
       "languages": "Multi idioma",
       "thanks": "Fugazi",
@@ -16051,8 +16056,8 @@
       "format": "pkg",
       "update": "1.25 - 4DLC",
       "fw": "5.05+",
-      "languages": "Multi idioma",
-      "thanks": "Highspeed33",
+      "languages": "Multi idioma (Latino)",
+      "thanks": "",
       "mod": "",
       "links": [
         {
@@ -18825,7 +18830,7 @@
     "cooperativo": "No",
     "multijugador": "Local y online",
     "color": "#f59e0b",
-    "cover": "https://i.postimg.cc/15RX8Fxp/Polish-20261220-135722117.png",
+    "cover": "http://imgfz.com/i/UuMys85.png",
     "trailer": "XTvBSY0YMyg",
     "screenshots": [
       "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/ss_11942c933c595bf0188d5ee22f6f6a7ed3cdf7d9.1920x1080.jpg?t=1785726916",
@@ -18953,19 +18958,23 @@
     "color": "#7c3aed",
     "cover": "http://imgfz.com/i/K7seVOc.png",
     "trailer": "5s6IsGJsozE",
-    "screenshots": [],
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/ec1c5b12fd1904e237665701d3d97b105d5fd34e/ss_ec1c5b12fd1904e237665701d3d97b105d5fd34e.1920x1080.jpg?t=1786452629",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/ef025167b934a2c87c4e535e8086ec4c8738e1f9/ss_ef025167b934a2c87c4e535e8086ec4c8738e1f9.1920x1080.jpg?t=1786452629",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721060/b50532c8f2f3fb749eae0cb63b3a00cf1f46f182/ss_b50532c8f2f3fb749eae0cb63b3a00cf1f46f182.1920x1080.jpg?t=1786452629"
+    ],
     "description": {
       "es": "Un action RPG oscuro en un mundo de fantasía decadente. Crea tu Inquisidor, domina clases y habilidades, y enfréntate a monstruos y brujas en combates desafiantes.",
       "en": "A dark action RPG set in a decaying fantasy world. Build your Inquisitor, master classes and skills, and face monsters and witches in challenging combat."
     },
     "download": {
       "region": "PPSA06960 - EUR",
-      "size": "13.6GB",
+      "size": "13.5GB",
       "format": "pkg",
-      "update": "01.006.002",
+      "update": "01.006.002+DLC",
       "fw": "5.00+",
       "languages": "Multi idioma",
-      "thanks": "DLPS Team - Farenheit",
+      "thanks": "DUPLEX - Farenheit",
       "mod": "",
       "links": [
         {
@@ -19097,6 +19106,1439 @@
         {
           "label": "Mediafire",
           "url": "https://ouo.io/d9HO7C",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ereban-shadow-legacy-ps5",
+    "console": "ps5",
+    "title": "Ereban: Shadow Legacy",
+    "genre": "Sigilo - Acción - Aventura",
+    "developer": "Baby Robot Games",
+    "publisher": "Baby Robot Games",
+    "year": 2024,
+    "rating": 75,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#4b5563",
+    "cover": "http://imgfz.com/i/9wPmzWp.png",
+    "trailer": "euSYQjDyMWQ",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671360/ss_a5880be3879b0df8a23de4f4f97b9fa60cdebba2.1920x1080.jpg?t=1776370419",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671360/ss_5078829cffdf48ffc10d7d435b1de33fa134afb1.1920x1080.jpg?t=1776370419",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1671360/ss_8f0eb27e11618e7e2ffe72c9f094dc72c65ec065.1920x1080.jpg?t=1776370419"
+    ],
+    "description": {
+      "es": "Juego de sigilo en el que eres Ayana, la última descendiente de una raza olvidada con el poder de fusionarte con las sombras. Infiltrate, evita o elimina enemigos y descubre la verdad sobre tu legado.",
+      "en": "A stealth-action game where you play as Ayana, the last descendant of a forgotten race with the power to merge with shadows. Sneak past or take down enemies and uncover the truth about your legacy."
+    },
+    "download": {
+      "region": "PPSA33221 - EUR",
+      "size": "6.51GB",
+      "format": "pkg",
+      "update": "01.000.000",
+      "fw": "4.00+",
+      "languages": "Multi idioma",
+      "thanks": "Rapunzel - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/bWgswg",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "remote-life-ps5",
+    "console": "ps5",
+    "title": "REMOTE LIFE",
+    "genre": "Shoot 'em up - Acción - Arcade",
+    "developer": "Next Game Level",
+    "publisher": "Next Game Level",
+    "year": 2019,
+    "rating": 70,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#0f766e",
+    "cover": "http://imgfz.com/i/atPAOyS.png",
+    "trailer": "87YXcn60h1Y",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126420/ss_aa6d2f5e08f240efb0f3a47292280e04e41353b4.1920x1080.jpg?t=1695711051",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126420/ss_8653e5e4cf0311b1ef8891c5558bdc926e3e6238.1920x1080.jpg?t=1695711051",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1126420/ss_4a5ae12f680124c6989719d20139c69044509fc8.1920x1080.jpg?t=1695711051"
+    ],
+    "description": {
+      "es": "Shoot 'em up lateral de acción frenética con estética biomecánica y alienígena. Pilota tu nave a través de escenarios brutales y enfréntate a hordas de enemigos en un mundo de horror tecnológico.",
+      "en": "A fast-paced 2D side-scrolling shoot 'em up with a biomechanical alien aesthetic. Pilot your ship through brutal stages and face hordes of enemies in a world of techno-horror."
+    },
+    "download": {
+      "region": "PPSA07487 - USA",
+      "size": "1.22GB",
+      "format": "pkg",
+      "update": "01.005.000",
+      "fw": "5.00+",
+      "languages": "Multi idioma",
+      "thanks": "DUPLEX - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/NUhv3L",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "grand-theft-auto-vi-ps5",
+    "console": "ps5",
+    "title": "Grand Theft Auto VI",
+    "genre": "Acción - Mundo abierto - Aventura",
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "year": 2025,
+    "rating": 99,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "Sí",
+    "color": "#e11d48",
+    "cover": "http://imgfz.com/i/GqjIH3b.png",
+    "trailer": "QdBZY2fkU-0",
+    "screenshots": [
+      "https://cdn.mobygames.com/screenshots/46240673-grand-theft-auto-vi-xbox-series-jason-has-to-start-at-the-very-b.png",
+      "https://cdn.mobygames.com/screenshots/46241003-grand-theft-auto-vi-xbox-series-lucia-teams-up-with-dunk-to-find.png",
+      "https://cdn.mobygames.com/screenshots/46240985-grand-theft-auto-vi-xbox-series-brian-and-i-take-out-the-attacki.png"
+    ],
+    "description": {
+      "es": "La nueva entrega de la saga Grand Theft Auto. Explora un enorme mundo abierto ambientado en el estado de Leonida y la ciudad de Vice City, con una historia criminal protagonizada por Lucia y Jason.",
+      "en": "The next entry in the Grand Theft Auto series. Explore a massive open world set in the state of Leonida and Vice City, following a criminal story led by Lucia and Jason."
+    },
+    "download": {
+      "region": "PPSA38500 - EUR",
+      "size": "198GB",
+      "format": "pkg",
+      "update": "01.002.001 - 14DLC",
+      "fw": "4.00+",
+      "languages": "Multi idioma",
+      "thanks": "Pippo26442999",
+      "mod": "",
+      "links": [
+        {
+          "label": "Gofile",
+          "url": "https://ouo.io/bl1Xm2",
+          "color": "green"
+        }
+      ]
+    }
+  },
+  {
+    "id": "astro-bot-ps5",
+    "console": "ps5",
+    "title": "Astro Bot",
+    "genre": "Plataformas - Aventura - Familiar",
+    "developer": "Team Asobi",
+    "publisher": "Sony Interactive Entertainment",
+    "year": 2024,
+    "rating": 94,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#2563eb",
+    "cover": "http://imgfz.com/i/GW7afEZ.png",
+    "trailer": "unYFdcEjV9k",
+    "screenshots": [
+      "https://image.api.playstation.com/vulcan/ap/rnd/202405/3117/147b69cc7115a326b753b6ddd0002959b9df57f9b65eeb71.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202405/3117/729ca560be7f771bd6f39c0151d49846bf8429ea2526920a.jpg",
+      "https://image.api.playstation.com/vulcan/ap/rnd/202405/3117/8ad534e3c6bb5a337acd1bf87d5e0dbdd636b0b8dfa0be31.jpg"
+    ],
+    "description": {
+      "es": "Aventura de plataformas en 3D protagonizada por Astro. Viaja por galaxias llenas de planetas creativos, rescata a los bots perdidos y aprovecha al máximo las funciones del mando DualSense.",
+      "en": "A 3D platforming adventure starring Astro. Travel across galaxies full of creative planets, rescue lost bots, and make the most of the DualSense controller's features."
+    },
+    "download": {
+      "region": "PPSA21567 - EUR",
+      "size": "34.9GB",
+      "format": "pkg",
+      "update": "01.019.000 - 2DLC",
+      "fw": "4.00+",
+      "languages": "Multi idioma",
+      "thanks": "Pippo26442999",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/0ymkL2",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "silent-hill-the-short-message-ps5",
+    "console": "ps5",
+    "title": "SILENT HILL: The Short Message",
+    "genre": "Terror - Psicológico - Narrativa",
+    "developer": "Konami / HexaDrive",
+    "publisher": "Konami",
+    "year": 2024,
+    "rating": 72,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7f1d1d",
+    "cover": "http://imgfz.com/i/ZnJGUi2.png",
+    "trailer": "RmEamyHS3c4",
+    "screenshots": [
+      "https://www.konami.com/games/silenthill/tsm/s/img/share_img.jpg",
+      "https://cdn.mobygames.com/screenshots/33021542-silent-hill-the-short-message-playstation-5-waking-up-in-a-weird.jpg",
+      "https://cdn.mobygames.com/screenshots/33021644-silent-hill-the-short-message-playstation-5-someone-spent-a-lot-.jpg"
+    ],
+    "description": {
+      "es": "Experiencia de terror psicológico en primera persona ambientada en un edificio abandonado. Sigue a Anita mientras explora lugares inquietantes, enfrenta sus miedos y descubre la verdad detrás de los mensajes que la atormentan.",
+      "en": "A first-person psychological horror experience set in an abandoned building. Follow Anita as she explores eerie locations, confronts her fears, and uncovers the truth behind the messages haunting her."
+    },
+    "download": {
+      "region": "PPSA10112 - ASIA",
+      "size": "11.5GB",
+      "format": "pkg",
+      "update": "01.000.001",
+      "fw": "5.00+",
+      "languages": "Multi idioma",
+      "thanks": "High-Speed007 - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/lo5kON",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "metal-slug-anthology-ps4",
+    "console": "ps4",
+    "title": "METAL SLUG ANTHOLOGY",
+    "genre": "Acción - Run and Gun - Arcade",
+    "developer": "SNK Playmore",
+    "publisher": "SNK Playmore",
+    "year": 2006,
+    "rating": 80,
+    "players": "1-2",
+    "cooperativo": "Local",
+    "multijugador": "Local",
+    "color": "#b45309",
+    "cover": "http://imgfz.com/i/4MRo5n3.jpeg",
+    "trailer": "ekja3iZS_T4",
+    "screenshots": [
+      "https://cdn.mobygames.com/screenshots/11625426-metal-slug-anthology-wii-metal-slug-1.jpg",
+      "https://cdn.mobygames.com/screenshots/11626569-metal-slug-anthology-wii-metal-slug-2.jpg",
+      "https://cdn.mobygames.com/screenshots/3108671-metal-slug-anthology-psp-metal-slug-gameplay.jpg"
+    ],
+    "description": {
+      "es": "Recopilación que reúne seis títulos clásicos de la serie Metal Slug: Metal Slug, 2, 3, 4, 5 y 6, con todo el caos, los enemigos y los tanques que caracterizan a la franquicia.",
+      "en": "Compilation bringing together six classic Metal Slug titles: Metal Slug, 2, 3, 4, 5 and 6, with all the chaos, enemies, and tanks that define the series."
+    },
+    "download": {
+      "region": "CUSA03749 - USA",
+      "size": "816MB",
+      "format": "pkg",
+      "update": "",
+      "fw": "",
+      "languages": "Inglés",
+      "thanks": "Opoisso983/Golemnight",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/zn1EFB",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "metal-slug-tactics-ps4",
+    "console": "ps4",
+    "title": "Metal Slug Tactics",
+    "genre": "Estrategia táctica - Acción - RPG",
+    "developer": "Leikir Studio",
+    "publisher": "Dotemu",
+    "year": 2024,
+    "rating": 84,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#d97706",
+    "cover": "http://imgfz.com/i/jSKyZaA.jpeg",
+    "trailer": "IAiJLObzB1U",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590760/ss_cd8c2ee59083568f7c3ece55334fa0a48360fb35.1920x1080.jpg?t=1791877230",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590760/ss_8831a90d23b6d1c7bf782db2520a687d9c1646ad.1920x1080.jpg?t=1791877230",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1590760/ss_f0d2af4840d254b6b7520f539ee6db382c841ec5.1920x1080.jpg?t=1791877230"
+    ],
+    "description": {
+      "es": "La serie Metal Slug reinventada como tactical RPG. Planifica cada movimiento en tableros tácticos con ritmo, adquisición de armas y combates llenos de acción.",
+      "en": "The Metal Slug series reinvented as a tactical RPG. Plan every move on tactical grids with rhythm, weapon acquisition, and action-packed battles."
+    },
+    "download": {
+      "region": "CUSA46824 - EUR",
+      "size": "1.32GB",
+      "format": "pkg",
+      "update": "1.05",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Opoisso893/Golemnight",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/XFVTZA",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "metal-slug-attack-reloaded-ps4",
+    "console": "ps4",
+    "title": "METAL SLUG ATTACK RELOADED",
+    "genre": "Estrategia - Acción - RPG",
+    "developer": "SNK Corporation",
+    "publisher": "SNK Corporation",
+    "year": 2024,
+    "rating": 75,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "Sí",
+    "color": "#92400e",
+    "cover": "http://imgfz.com/i/GTgVaIj.jpeg",
+    "trailer": "vlwzq9Z6PA4",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322440/ss_59b93921d2a1b76dd0893ef1d02eb33bde49ebd1.1920x1080.jpg?t=1733217858",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322440/ss_232344f3f321d2e1ba7572527ea86d012fd20003.1920x1080.jpg?t=1733217858",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322440/ss_0fe7a40ea1d926479833236dce2237097dcac314.1920x1080.jpg?t=1733217858"
+    ],
+    "description": {
+      "es": "Versión remasterizada de Metal Slug Attack con batallas estratégicas en 2D, unidades icónicas de la saga y combates por turnos llenos de acción.",
+      "en": "Remastered version of Metal Slug Attack featuring 2D strategic battles, iconic series units, and turn-based action combat."
+    },
+    "download": {
+      "region": "CUSA45555 - USA",
+      "size": "3.60GB",
+      "format": "pkg",
+      "update": "1.10",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Pout",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/xYSnxy",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ninja-gaiden-sigma-ps4",
+    "console": "ps4",
+    "title": "Ninja Gaiden Sigma",
+    "genre": "Acción - Hack and Slash",
+    "developer": "Team Ninja",
+    "publisher": "Koei Tecmo",
+    "year": 2007,
+    "rating": 86,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#991b1b",
+    "cover": "http://imgfz.com/i/qL5efzy.png",
+    "trailer": "_U5gB3l1v1U",
+    "screenshots": [
+      "https://cdn.mobygames.com/promos/2249558-ninja-gaiden-sigma-screenshot.jpg",
+      "https://www.gamecity.ne.jp/ngsv/img/screenshots/img_005.jpg",
+      "https://www.gamecity.ne.jp/ngsv/img/screenshots/img_015.jpg"
+    ],
+    "description": {
+      "es": "Remasterización de Ninja Gaiden para PS3/PS4. Controla a Ryu Hayabusa en una aventura de acción frenética con combates exigentes, armas variadas y escenarios espectaculares.",
+      "en": "Remaster of Ninja Gaiden. Take control of Ryu Hayabusa in a fast-paced action adventure featuring demanding combat, a variety of weapons, and spectacular stages."
+    },
+    "download": {
+      "region": "CUSA25891 - USA",
+      "size": "4.09GB",
+      "format": "pkg",
+      "update": "1.04",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Opoisso893",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/L0AYA3",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ninja-gaiden-sigma-2-ps4",
+    "console": "ps4",
+    "title": "Ninja Gaiden Sigma 2",
+    "genre": "Acción - Hack and Slash",
+    "developer": "Team Ninja",
+    "publisher": "Koei Tecmo",
+    "year": 2009,
+    "rating": 84,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7f1d1d",
+    "cover": "http://imgfz.com/i/1cIbL6W.png",
+    "trailer": "4UoiBvBtY90",
+    "screenshots": [
+      "https://cdn.mobygames.com/promos/11074105-ninja-gaiden-sigma-2-screenshot-black-dragon-boss.jpg",
+      "https://cdn.mobygames.com/promos/11067141-ninja-gaiden-sigma-2-screenshot-marbus.jpg",
+      "https://cdn.mobygames.com/promos/11421067-ninja-gaiden-sigma-2-screenshot-rachel.jpg"
+    ],
+    "description": {
+      "es": "Segunda entrega de la saga remasterizada para PS3/PS4. Ryu Hayabusa y sus aliadas se enfrentan a hordas de enemigos en combates aún más rápidos y brutales.",
+      "en": "Second entry in the series remastered for PS3/PS4. Ryu Hayabusa and his allies face hordes of enemies in even faster, more brutal combat."
+    },
+    "download": {
+      "region": "CUSA25894 - USA",
+      "size": "4.06GB",
+      "format": "pkg",
+      "update": "1.02",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Opoisso893",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/3Itcx08",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ninja-gaiden-3-razors-edge-ps4",
+    "console": "ps4",
+    "title": "NINJA GAIDEN 3 Razors Edge",
+    "genre": "Acción - Hack and Slash",
+    "developer": "Team Ninja",
+    "publisher": "Koei Tecmo",
+    "year": 2012,
+    "rating": 76,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#450a0a",
+    "cover": "http://imgfz.com/i/qHdwXnA.png",
+    "trailer": "ZHCYAlWhMFQ",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369760/ss_43c48731780fd2bada6d435cfcea5d7040abb2fa.1920x1080.jpg?t=1760595589",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369760/ss_7be4a4cbf35cb6f292cd77fad7c51dda7967048f.1920x1080.jpg?t=1760595589",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1369760/ss_d9c2a038d2633169e2a8de8ff3dd80f6b804a4ca.1920x1080.jpg?t=1760595589"
+    ],
+    "description": {
+      "es": "Versión definitiva de Ninja Gaiden 3 con el modo Razor's Edge, nuevas armas, desafíos y personajes jugables adicionales, incluida Ayane.",
+      "en": "Definitive version of Ninja Gaiden 3 featuring the Razor's Edge mode, new weapons, challenges, and additional playable characters including Ayane."
+    },
+    "download": {
+      "region": "CUSA24123 - USA",
+      "size": "3.67GB",
+      "format": "pkg",
+      "update": "1.01",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Opoisso893",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/I8RQzP7",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dishonored-death-of-the-outsider-ps4",
+    "console": "ps4",
+    "title": "Dishonored Death of the Outsider",
+    "genre": "Acción - Sigilo - Aventura",
+    "developer": "Arkane Studios",
+    "publisher": "Bethesda Softworks",
+    "year": 2017,
+    "rating": 83,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#134e4a",
+    "cover": "http://imgfz.com/i/ulYwVTX.png",
+    "trailer": "Nea82Rt5vRI",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/614570/ss_9b57696ef28d1c46c54dfe2d3117693fb6dd2b33.1920x1080.jpg?t=1750785506",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/614570/ss_dc9833e5773668db1091265e0080d398b1b3974e.1920x1080.jpg?t=1750785506",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/614570/ss_9019b3525f41db05bcba7486038298bca9ace86e.1920x1080.jpg?t=1750785506"
+    ],
+    "description": {
+      "es": "Expansión independiente ambientada en Dunwall. Controla a Billie Lurk en una misión para eliminar al Outsider, con poderes sobrenaturales y libertad táctica.",
+      "en": "Standalone expansion set in Dunwall. Take control of Billie Lurk on a mission to kill the Outsider, using supernatural powers and tactical freedom."
+    },
+    "download": {
+      "region": "CUSA08793 - USA",
+      "size": "26.8GB",
+      "format": "pkg",
+      "update": "1.02",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Latino)",
+      "thanks": "Kbis",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/u2OIkp",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dishonored-definitive-edition-ps4",
+    "console": "ps4",
+    "title": "Dishonored Definitive Edition",
+    "genre": "Acción - Sigilo - Aventura",
+    "developer": "Arkane Studios",
+    "publisher": "Bethesda Softworks",
+    "year": 2016,
+    "rating": 88,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#0f766e",
+    "cover": "http://imgfz.com/i/KrA837I.png",
+    "trailer": "hbZI08Wxd-k",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205100/ss_409bb8591d4c8278815510d9be737b57dfc57e06.1920x1080.jpg?t=1789050056",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205100/ss_32d76a6ff4b216410b90ff2cdb7107a28a1baed2.1920x1080.jpg?t=1789050056",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/205100/ss_fd7613fa1b8f19674cc0b4cd53db39c9618641fd.1920x1080.jpg?t=1789050056"
+    ],
+    "description": {
+      "es": "Edición definitiva de Dishonored que incluye el juego base y todas las expansiones (The Knife of Dunwall, The Brigmore Witches y Void Walker's Arsenal). Encarna a Corvo Attano en la ciudad de Dunwall.",
+      "en": "Definitive edition of Dishonored including the base game and all expansions (The Knife of Dunwall, The Brigmore Witches, and Void Walker's Arsenal). Play as Corvo Attano in the city of Dunwall."
+    },
+    "download": {
+      "region": "CUSA02218 - USA",
+      "size": "18.4GB",
+      "format": "pkg",
+      "update": "1.03",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Droby25",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/aGwdqb",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dishonored-2-ps4",
+    "console": "ps4",
+    "title": "Dishonored 2",
+    "genre": "Acción - Sigilo - Aventura",
+    "developer": "Arkane Studios",
+    "publisher": "Bethesda Softworks",
+    "year": 2016,
+    "rating": 86,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#115e59",
+    "cover": "http://imgfz.com/i/fM0X1LA.png",
+    "trailer": "3WmlMWuirjA",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/ss_f2206b92cfde7e2c63a106e35ddc847700a2f7d8.1920x1080.jpg?t=1750785918",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/ss_29982f240a3bca5bcf7f4a2150b88ea7de240df0.1920x1080.jpg?t=1750785918",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/403640/ss_4095dc87c8e6f8a3f6a12134e1e0f3bb3e9aa808.1920x1080.jpg?t=1750785918"
+    ],
+    "description": {
+      "es": "Secuela de Dishonored ambientada en la ciudad de Karnaca. Elige entre Corvo Attano o Emily Kaldwin y usa poderes sobrenaturales y sigilo para recuperar el trono.",
+      "en": "Sequel to Dishonored set in the city of Karnaca. Choose between Corvo Attano or Emily Kaldwin and use supernatural powers and stealth to reclaim the throne."
+    },
+    "download": {
+      "region": "CUSA03642 - USA",
+      "size": "50GB",
+      "format": "pkg",
+      "update": "1.07 - DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "CyB1K",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/GclRQrZ",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-binding-of-isaac-rebirth-ps4",
+    "console": "ps4",
+    "title": "The Binding of Isaac Rebirth",
+    "genre": "Acción - Roguelike - Indie",
+    "developer": "Edmund McMillen",
+    "publisher": "Edmund McMillen",
+    "year": 2014,
+    "rating": 87,
+    "players": "1-2",
+    "cooperativo": "Local",
+    "multijugador": "Local",
+    "color": "#854d0e",
+    "cover": "http://imgfz.com/i/5H1wFu9.png",
+    "trailer": "7fTPuAlCWEk",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/ss_25a4a446a433218d41a7e87e35b60c297e68e7a4.1920x1080.jpg?t=1731977365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/ss_19ef624e8d97136ba6f928d389b85f7b8130c37a.1920x1080.jpg?t=1731977365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/ss_9fa4199fa93cb8b1edd8780fa6ce9e80d2bfb503.1920x1080.jpg?t=1731977365"
+    ],
+    "description": {
+      "es": "Roguelike de mazmorras inspirado en la historia bíblica de Isaac. Explora sótanos llenos de monstruos, recoge objetos y descubre cientos de combinaciones en cada partida.",
+      "en": "Dungeon roguelike inspired by the biblical story of Isaac. Explore monster-filled basements, collect items, and uncover hundreds of combinations in every run."
+    },
+    "download": {
+      "region": "CUSA00792 - USA",
+      "size": "1.25GB",
+      "format": "pkg",
+      "update": "1.16 - 3DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "CyB1k & Fugazi",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/CMQfdV",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "efootball-pes-2021-season-update-ps4",
+    "console": "ps4",
+    "title": "eFootball PES 2021 SEASON UPDATE",
+    "genre": "Deportes - Fútbol",
+    "developer": "Konami Digital Entertainment",
+    "publisher": "Konami Digital Entertainment",
+    "year": 2020,
+    "rating": 78,
+    "players": "1-2",
+    "cooperativo": "No",
+    "multijugador": "En línea / Local",
+    "color": "#1d4ed8",
+    "cover": "http://imgfz.com/i/RNlyBtC.png",
+    "trailer": "GSXViWOyEO4",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259970/ss_6a6d8831352e1fbb387966b0128b7728a095d5af.1920x1080.jpg?t=1639008061",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259970/ss_05b5733f8fc79533ffe773dfb628c1995d10af00.1920x1080.jpg?t=1639008061",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259970/ss_0e814100dc3fca73e76a1c592316ed9285a374a6.1920x1080.jpg?t=1639008061"
+    ],
+    "description": {
+      "es": "Edición de temporada de PES 2021 con las plantillas y competiciones actualizadas, jugabilidad refinada y modos clásicos de fútbol.",
+      "en": "Season edition of PES 2021 with updated rosters and competitions, refined gameplay, and classic football modes."
+    },
+    "download": {
+      "region": "CUSA18740 - EUR",
+      "size": "38.9GB",
+      "format": "pkg",
+      "update": "1.08",
+      "fw": "7.50+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Rudeus Greyrat",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/TNv6AQ",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "venus-vacation-prism-dead-or-alive-xtreme-ps4",
+    "console": "ps4",
+    "title": "Venus Vacation PRISM DEAD OR ALIVE Xtreme",
+    "genre": "Simulación - Aventura - Recreativos",
+    "developer": "Team Ninja",
+    "publisher": "Koei Tecmo",
+    "year": 2025,
+    "rating": 75,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#be185d",
+    "cover": "http://imgfz.com/i/kSL9yDv.png",
+    "trailer": "4EC0dIdqyrY",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3155730/264072b6d28d761f0ef46c064c0f57b325d6f15b/ss_264072b6d28d761f0ef46c064c0f57b325d6f15b.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3155730/c6fcaf655959d5380fc9ce43a0678032e4eb930b/ss_c6fcaf655959d5380fc9ce43a0678032e4eb930b.1920x1080.jpg",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3155730/cf675135f3151c0d196e0a2dd02eac2a9172529b/ss_cf675135f3151c0d196e0a2dd02eac2a9172529b.1920x1080.jpg"
+    ],
+    "description": {
+      "es": "Nueva entrega de la serie DEAD OR ALIVE Xtreme ambientada en una isla tropical. Disfruta de actividades, minijuegos y sesiones fotográficas con las chicas de Venus Vacation.",
+      "en": "New entry in the DEAD OR ALIVE Xtreme series set on a tropical island. Enjoy activities, minigames, and photo sessions with the Venus Vacation cast."
+    },
+    "download": {
+      "region": "CUSA50687 - ASIA",
+      "size": "9.57GB",
+      "format": "pkg",
+      "update": "1.03",
+      "fw": "5.05+",
+      "languages": "inglés, japonés",
+      "thanks": "TRIFECTA",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/V1efjFI",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sparking-zero-port-ps4",
+    "console": "ps4",
+    "title": "Sparking Zero (Port)",
+    "genre": "Lucha - Acción - Anime",
+    "developer": "Spike Chunsoft",
+    "publisher": "Bandai Namco Entertainment",
+    "year": 2024,
+    "rating": 82,
+    "players": "1-2",
+    "cooperativo": "No",
+    "multijugador": "Local y online",
+    "color": "#ea580c",
+    "cover": "http://imgfz.com/i/jBVrbAN.png",
+    "trailer": "XTvBSY0YMyg",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/ss_11942c933c595bf0188d5ee22f6f6a7ed3cdf7d9.1920x1080.jpg?t=1785726916",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/ss_edf6973923cb0d2ad72acecc014262a6de55a608.1920x1080.jpg?t=1785726916",
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/ss_f4ec953421c54bf74bdca77ceed361ad7b509858.1920x1080.jpg?t=1785726916"
+    ],
+    "description": {
+      "es": "Port no oficial para PS4 de DRAGON BALL: Sparking! ZERO, que lleva los combates de la saga Budokai Tenkaichi a la consola con batallas espectaculares y un enorme elenco de personajes.",
+      "en": "Unofficial PS4 port of DRAGON BALL: Sparking! ZERO, bringing Budokai Tenkaichi battles to the console with spectacular fights and a massive character roster."
+    },
+    "download": {
+      "region": "SZPR00002",
+      "size": "33GB",
+      "format": "pkg",
+      "update": "Beta 0.2.0",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Latino)",
+      "thanks": "VId439",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/dhS9Ym",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "resident-evil-requiem-ps5",
+    "console": "ps5",
+    "title": "Resident Evil Requiem",
+    "genre": "Terror - Supervivencia - Acción",
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "year": 2026,
+    "rating": 86,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7f1d1d",
+    "cover": "http://imgfz.com/i/yCclPa4.png",
+    "trailer": "YoFXs6Ifna8",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1798076642",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.1920x1080.jpg?t=1798076642",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.1920x1080.jpg?t=1798076642"
+    ],
+    "description": {
+      "es": "Nueva entrega principal de Resident Evil con terror de supervivencia y acción. Una investigación en medio del renacimiento de los brotes virales lleva a los protagonistas a enfrentarse a horrores inéditos.",
+      "en": "A new mainline Resident Evil entry blending survival horror and action. An investigation amid the return of viral outbreaks forces its protagonists to face terrifying new threats."
+    },
+    "download": {
+      "region": "PPSA31246 - EUR",
+      "size": "72.48GB",
+      "format": "pkg",
+      "update": "01.310.000 - 2DLC",
+      "fw": "4.00+",
+      "languages": "Multi idioma (Latino/Castellano)",
+      "thanks": "Pippo26442999",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/jih9VX",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "reanimal-ps5",
+    "console": "ps5",
+    "title": "REANIMAL",
+    "genre": "Terror - Aventura - Cooperativo",
+    "developer": "Tarsier Studios",
+    "publisher": "THQ Nordic",
+    "year": 2026,
+    "rating": 78,
+    "players": "1-2",
+    "cooperativo": "Local / En línea",
+    "multijugador": "Cooperativo",
+    "color": "#4c1d95",
+    "cover": "http://imgfz.com/i/oRJFK5a.png",
+    "trailer": "V6NhwZpqo3Q",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/19a638fbf5e2821fae387f88e492c44801f47885/ss_19a638fbf5e2821fae387f88e492c44801f47885.1920x1080.jpg?t=1797617935",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/dccf798f7e98af871edc4b625700f2005854e9cb/ss_dccf798f7e98af871edc4b625700f2005854e9cb.1920x1080.jpg?t=1797617935",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/82ca7105ed03969d014465312fb15050b029fc94/ss_82ca7105ed03969d014465312fb15050b029fc94.1920x1080.jpg?t=1797617935"
+    ],
+    "description": {
+      "es": "Aventura de terror cooperativa creada por Tarsier Studios. Dos hermanos atraviesan un mundo oscuro y perturbador para encontrar a sus amigos desaparecidos, resolviendo acertijos y escapando de criaturas aterradoras.",
+      "en": "Cooperative horror adventure from Tarsier Studios. Two siblings journey through a dark, unsettling world to find their missing friends, solving puzzles and escaping terrifying creatures."
+    },
+    "download": {
+      "region": "PPSA23372 - EUR",
+      "size": "12.1GB",
+      "format": "pkg",
+      "update": "01.000.012 - 4DLC",
+      "fw": "4.00+",
+      "languages": "Multi idioma (Latino/Castellano)",
+      "thanks": "Deckerr97 - Pippo26442999",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/8GNjcF",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "the-legend-of-zelda-ocarina-of-time-port-ps5",
+    "console": "ps5",
+    "title": "The Legend of Zelda Ocarina of Time (Port)",
+    "genre": "Aventura - Acción - Port",
+    "developer": "Nintendo",
+    "publisher": "Nintendo",
+    "year": 2026,
+    "rating": 95,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#15803d",
+    "cover": "http://imgfz.com/i/7VXlAMa.png",
+    "trailer": "T4Eh0M-Sh_g",
+    "screenshots": [
+      "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000130792/2e76ea7cb3eb833a0cbe8c9b016b28b3a7ef95838b66c1eaced1c0db7747dd37",
+      "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000130792/5a35ca13d17509ef3d469db21d0abb24a1d4c47f5d4fb950da4878b1cd97cab7",
+      "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000130792/67d498d429f20cc080565aa28f14ddd9a996a6e058e7717009389cdce9afd661"
+    ],
+    "description": {
+      "es": "Port para PS5 del remake de The Legend of Zelda: Ocarina of Time. Acompaña a Link a través de Hyrule, resuelve los acertijos de sus templos y enfréntate a Ganondorf en una aventura legendaria renovada.",
+      "en": "PS5 port of the remake of The Legend of Zelda: Ocarina of Time. Follow Link across Hyrule, solve the puzzles of its temples, and face Ganondorf in a legendary adventure reimagined."
+    },
+    "download": {
+      "region": "PPSA93339 - USA",
+      "size": "33.3GB",
+      "format": "pkg",
+      "update": "Oberon 4.5.0",
+      "fw": "",
+      "languages": "Multi idioma (Latino/Castellano)",
+      "thanks": "MJL",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/GYStGw",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "archvale-switch",
+    "console": "switch",
+    "title": "Archvale",
+    "genre": "Acción - Aventura - RPG",
+    "developer": "idoz & phops",
+    "publisher": "Balor Games / Humble Games",
+    "year": 2021,
+    "rating": 80,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#b45309",
+    "cover": "http://imgfz.com/i/TNLtrcF.png",
+    "trailer": "SoJEV7MCaM8",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296360/ss_f29186520b1214fd7d728911b00742e87153fa12.1920x1080.jpg?t=1773690523",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296360/ss_d62dde9e1ca46d028c5d5f8188be158935dbe51d.1920x1080.jpg?t=1773690523",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1296360/ss_5d73ebd2a0180077e60397b8c6763b81db1ec407.1920x1080.jpg?t=1773690523"
+    ],
+    "description": {
+      "es": "Aventura de acción con pixel art y combates frenéticos. Explora un mundo lleno de mazmorras, forja armas con los materiales que encuentres y derrota a los guardianes de los sellos para restaurar el equilibrio.",
+      "en": "Pixel-art action adventure with fast-paced combat. Explore a world of dungeons, craft weapons from the materials you find, and defeat the seal guardians to restore balance."
+    },
+    "download": {
+      "region": "0100A4D0146B2000",
+      "size": "1.71GB",
+      "format": "xci",
+      "update": "1.1.4",
+      "fw": "13.2.1",
+      "languages": "Japonés, Francés, Alemán, Ruso, Chino simplificado, Español de América Latina, Inglés",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/TsdeNm",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mario-kart-retro-rewind-port-switch",
+    "console": "switch",
+    "title": "Mario Kart Retro Rewind (Port)",
+    "genre": "Carreras - Arcade - Mod",
+    "developer": "Retro Rewind Team",
+    "publisher": "Nintendo",
+    "year": 2025,
+    "rating": 85,
+    "players": "1-4",
+    "cooperativo": "Local y online",
+    "multijugador": "Local y online",
+    "color": "#dc2626",
+    "cover": "http://imgfz.com/i/wuHKA5y.png",
+    "trailer": "slYzLXB2TP4",
+    "screenshots": [
+      "https://hacksguidewiki.sfo3.digitaloceanspaces.com/hacksguidewiki/MarioKart-Retro-Rewind-Screenshot.png",
+      "https://i.ytimg.com/vi/slYzLXB2TP4/maxresdefault.jpg",
+      "https://i.ytimg.com/vi/2KSUw_BBUco/maxresdefault.jpg"
+    ],
+    "description": {
+      "es": "Port para Switch del mod Retro Rewind de Mario Kart Wii, que reúne circuitos clásicos y retro de toda la saga, personajes adicionales, nuevo modo misión y carreras en línea con la comunidad.",
+      "en": "Switch port of the Mario Kart Wii Retro Rewind mod, gathering classic and retro tracks from across the series, extra characters, a new Mission Mode, and online races with the community."
+    },
+    "download": {
+      "region": "",
+      "size": "4.71GB",
+      "format": "nro",
+      "update": "",
+      "fw": "",
+      "languages": "Inglés",
+      "thanks": "",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/rF1f7h",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "killing-floor-2-ps4",
+    "console": "ps4",
+    "title": "Killing Floor 2",
+    "genre": "Acción - Shooter - Terror cooperativo",
+    "developer": "Tripwire Interactive",
+    "publisher": "Tripwire Interactive",
+    "year": 2016,
+    "rating": 75,
+    "players": "1-6",
+    "cooperativo": "En línea",
+    "multijugador": "En línea",
+    "color": "#991b1b",
+    "cover": "http://imgfz.com/i/8tIX7pg.png",
+    "trailer": "C6C2czPIV3A",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/ss_12163b780191f084acf7cdf54e2e98e4129e297a.1920x1080.jpg?t=1774538987",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/ss_01ab15f45fb088b7e6f5d21128517a5711f7362a.1920x1080.jpg?t=1774538987",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/232090/ss_e2a49c649cde0f214b1cbeab7005b6f43d1c4ab7.1920x1080.jpg?t=1774538987"
+    ],
+    "description": {
+      "es": "Shooter cooperativo en primera persona donde hasta 6 jugadores se enfrentan a oleadas de criaturas mutantes conocidas como Zeds en combates sangrientos y frenéticos.",
+      "en": "Co-op first-person shooter where up to 6 players fight waves of mutant creatures known as Zeds in brutal, fast-paced combat."
+    },
+    "download": {
+      "region": "CUSA05179 - EUR",
+      "size": "47.2GB",
+      "format": "pkg",
+      "update": "1.78",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "Opoisso893/Golemnight",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/oSeh4h",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "marvels-guardians-of-the-galaxy-ps4",
+    "console": "ps4",
+    "title": "Marvel's Guardians of the Galaxy",
+    "genre": "Acción - Aventura",
+    "developer": "Eidos-Montréal",
+    "publisher": "Square Enix",
+    "year": 2021,
+    "rating": 80,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#7c3aed",
+    "cover": "http://imgfz.com/i/hNo6lsG.png",
+    "trailer": "VdMiY9MEeMk",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_762e9aa91609ac1ef1f20c7dd1a2de2b32060234.1920x1080.jpg?t=1780588517",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_815ef8c726e21a388d8ca331c2609c2d46ceeb32.1920x1080.jpg?t=1780588517",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/ss_d8190bc069fb9c182068811af9914fc333184657.1920x1080.jpg?t=1780588517"
+    ],
+    "description": {
+      "es": "Aventura de acción en tercera persona donde lideras a los Guardianes de la Galaxia. Toma decisiones, combate con estilo y vive una historia original llena de humor y caos cósmico.",
+      "en": "A third-person action-adventure where you lead the Guardians of the Galaxy. Make choices, fight with style, and experience an original story full of humor and cosmic chaos."
+    },
+    "download": {
+      "region": "CUSA24103 - EUR",
+      "size": "63.1GB",
+      "format": "pkg",
+      "update": "1.07 - 3DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Latino/Castellano)",
+      "thanks": "Opoisso893/Golemnight",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/ogeXZNS",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "outlaws-handful-of-missions-remaster-ps4",
+    "console": "ps4",
+    "title": "Outlaws + Handful of Missions Remaster",
+    "genre": "Acción - Shooter - Western",
+    "developer": "LucasArts / Nightdive Studios",
+    "publisher": "Atari",
+    "year": 2025,
+    "rating": 78,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#92400e",
+    "cover": "http://imgfz.com/i/fRF9UaZ.png",
+    "trailer": "qzB7qpClDpE",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366780/e75aa5bc9f2b57b79a8767638f5308e8f88129ab/ss_e75aa5bc9f2b57b79a8767638f5308e8f88129ab.1920x1080.jpg?t=1772822922",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366780/4f41e751d944ceb8f2d00cf5dc25c2f95d867870/ss_4f41e751d944ceb8f2d00cf5dc25c2f95d867870.1920x1080.jpg?t=1772822922",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3366780/cdd56199b810dd52035b625ad6a2158416a9596e/ss_cdd56199b810dd52035b625ad6a2158416a9596e.1920x1080.jpg?t=1772822922"
+    ],
+    "description": {
+      "es": "Remaster del clásico western de LucasArts. Vuelve la historia de James Anderson en una aventura de disparos en primera persona, con la expansión Handful of Missions incluida y mejoras modernas.",
+      "en": "Remaster of LucasArts' classic western. James Anderson's story returns in a first-person shooter adventure, including the Handful of Missions expansion and modern enhancements."
+    },
+    "download": {
+      "region": "CUSA53230 - USA",
+      "size": "7.20GB",
+      "format": "pkg",
+      "update": "1.03",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "CyB1K",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/OaQlma",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lego-star-wars-the-skywalker-saga-ps4",
+    "console": "ps4",
+    "title": "LEGO Star Wars The Skywalker Saga",
+    "genre": "Acción - Aventura - Familiar",
+    "developer": "TT Games",
+    "publisher": "Warner Bros. Games",
+    "year": 2022,
+    "rating": 82,
+    "players": "1-2",
+    "cooperativo": "Local",
+    "multijugador": "Local",
+    "color": "#1d4ed8",
+    "cover": "http://imgfz.com/i/7O0DTul.png",
+    "trailer": "n49TsZAwFEs",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/ss_7b54bb64490ba1ad69881ae6779bf45cba01d31b.1920x1080.jpg?t=1793839537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/ss_11724e6828790b387c50faca84ac7b1117a7077c.1920x1080.jpg?t=1793839537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/ss_bfdacc6a1cd6092fa5510fd6120ccbdac5ecd461.1920x1080.jpg?t=1793839537"
+    ],
+    "description": {
+      "es": "Revive las nueve películas de la saga Skywalker en formato LEGO, con cientos de personajes jugables, combates renovados y la libertad de explorar la galaxia a tu manera.",
+      "en": "Relive all nine Skywalker saga films in LEGO form, with hundreds of playable characters, revamped combat, and the freedom to explore the galaxy your way."
+    },
+    "download": {
+      "region": "CUSA13794 - USA",
+      "size": "33.6GB",
+      "format": "pkg",
+      "update": "1.10 - 14DLC",
+      "fw": "9.00+",
+      "languages": "Multi idioma (Latino)",
+      "thanks": "CyB1K",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/Lbs6iT",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "split-fiction-ps5",
+    "console": "ps5",
+    "title": "Split Fiction",
+    "genre": "Aventura - Cooperativo - Acción",
+    "developer": "Hazelight Studios",
+    "publisher": "Electronic Arts",
+    "year": 2025,
+    "rating": 91,
+    "players": "1-2",
+    "cooperativo": "Local / En línea",
+    "multijugador": "Cooperativo",
+    "color": "#7c3aed",
+    "cover": "http://imgfz.com/i/lpItzX5.png",
+    "trailer": "vRDXNJJ5Y3c",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5e3f5393e455fad3b5fa3f2fe469d9ad6b519069/ss_5e3f5393e455fad3b5fa3f2fe469d9ad6b519069.1920x1080.jpg?t=1763484567",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/c631eecc779a528b0f5d5eb6c0400f700cc12a79/ss_c631eecc779a528b0f5d5eb6c0400f700cc12a79.1920x1080.jpg?t=1763484567",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/be41de926028f953325b2374fad06b9c8c7abb43/ss_be41de926028f953325b2374fad06b9c8c7abb43.1920x1080.jpg?t=1763484567"
+    ],
+    "description": {
+      "es": "Aventura cooperativa de los creadores de It Takes Two. Mio y Zoe, dos escritoras atrapadas en sus propias historias de ciencia ficción y fantasía, deben colaborar para escapar de mundos que cambian constantemente.",
+      "en": "Co-op adventure from the creators of It Takes Two. Mio and Zoe, two writers trapped inside their own sci-fi and fantasy stories, must work together to escape worlds that constantly shift."
+    },
+    "download": {
+      "region": "PPSA08560 - USA",
+      "size": "73.8GB",
+      "format": "pkg",
+      "update": "v01.500.000",
+      "fw": "4.00",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "DUPLEX - SIESPta - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/3c2bE8",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "a-plague-tale-requiem-ps5",
+    "console": "ps5",
+    "title": "A Plague Tale Requiem",
+    "genre": "Acción - Aventura - Sigilo",
+    "developer": "Asobo Studio",
+    "publisher": "Focus Entertainment",
+    "year": 2022,
+    "rating": 82,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#78350f",
+    "cover": "http://imgfz.com/i/lcu3yCX.png",
+    "trailer": "qIbzwb8vzNI",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/ss_9cbcd6b81cc32ecf75b36f40b92157da78a19598.1920x1080.jpg?t=1784712272",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/ss_1429300fd4c86bac7a5abfd31c3e14a4115bf641.1920x1080.jpg?t=1784712272",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1182900/ss_a8ce48e34efa5b0bbb4fbe6efa601ed7a33f6c23.1920x1080.jpg?t=1784712272"
+    ],
+    "description": {
+      "es": "Amicia y Hugo viajan al sur en busca de una nueva vida, pero la maldición del niño despierta de nuevo. Una emotiva aventura de sigilo y acción en un mundo asolado por la peste y las ratas.",
+      "en": "Amicia and Hugo journey south seeking a new life, but the boy's curse awakens again. An emotional stealth-action adventure in a world ravaged by plague and rats."
+    },
+    "download": {
+      "region": "PPSA05366 - USA",
+      "size": "47.1GB",
+      "format": "pkg",
+      "update": "01.005.000 - DLC",
+      "fw": "4.00+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "José Carrión - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/TkpXmcf",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mortal-kombat-1-ps5",
+    "console": "ps5",
+    "title": "Mortal Kombat 1",
+    "genre": "Lucha - Acción",
+    "developer": "NetherRealm Studios",
+    "publisher": "Warner Bros. Games",
+    "year": 2023,
+    "rating": 83,
+    "players": "1-2",
+    "cooperativo": "No",
+    "multijugador": "Local y online",
+    "color": "#b91c1c",
+    "cover": "http://imgfz.com/i/C8mXSZc.png",
+    "trailer": "LrNumBZGZ0o",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_7eb14734a264570367c607698371e492415f48a4.1920x1080.jpg?t=1778795130",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_29b0a9e87d5a4981d7403994b661c43117a87d84.1920x1080.jpg?t=1778795130",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1971870/ss_18eadd6859ed15531d25cd67fe1d2402e9bf75b3.1920x1080.jpg?t=1778795130"
+    ],
+    "description": {
+      "es": "Reinicio de la saga Mortal Kombat en la nueva era creada por Liu Kang. Combates brutales, Kameo Fighters y una historia cinematográfica que reinventa a los luchadores clásicos.",
+      "en": "A reboot of Mortal Kombat in the new era shaped by Liu Kang. Brutal fights, Kameo Fighters, and a cinematic story that reimagines the classic warriors."
+    },
+    "download": {
+      "region": "PPSA07570 - USA",
+      "size": "141GB",
+      "format": "pkg",
+      "update": "01.010.001 - 30DLC",
+      "fw": "4.00+",
+      "languages": "Multi idioma (Latino/Castellano)",
+      "thanks": "High-Speed007 - Pippo26442999",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/ZpNAira",
+          "color": "blue"
+        },
+        {
+          "label": "Gofile",
+          "url": "https://ouo.io/fUl6Vo",
+          "color": "green"
+        }
+      ]
+    }
+  },
+  {
+    "id": "assassins-creed-unity-ps4",
+    "console": "ps4",
+    "title": "Assassin's Creed Unity",
+    "genre": "Acción - Aventura - Sigilo",
+    "developer": "Ubisoft",
+    "publisher": "Ubisoft",
+    "year": 2014,
+    "rating": 70,
+    "players": "1-4",
+    "cooperativo": "En línea",
+    "multijugador": "En línea",
+    "color": "#1e3a5f",
+    "cover": "http://imgfz.com/i/kn8MlRj.png",
+    "trailer": "UL11MyWoP0U",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289650/ss_19c1c8d52d714fe8d0a0277c36832b4e0ad5def3.1920x1080.jpg?t=1786632648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289650/ss_d825c8fd7c5472d17732bf3480760dd88924e551.1920x1080.jpg?t=1786632648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289650/ss_42c6e1765549541d5576ec5bdb01cbc45f376444.1920x1080.jpg?t=1786632648"
+    ],
+    "description": {
+      "es": "Vive la Revolución Francesa como Arno Dorian en un París recreado con gran detalle. Parkour, sigilo y asesinatos en una historia de redención, con misiones cooperativas para hasta 4 jugadores.",
+      "en": "Experience the French Revolution as Arno Dorian in a richly detailed Paris. Parkour, stealth, and assassinations in a story of redemption, with co-op missions for up to 4 players."
+    },
+    "download": {
+      "region": "CUSA00663 - USA",
+      "size": "49.2GB",
+      "format": "pkg",
+      "update": "1.06 - 6DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Latino/Castellano)",
+      "thanks": "CyB1K",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/M9pk7se",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "far-cry-5-ps4",
+    "console": "ps4",
+    "title": "Far Cry 5",
+    "genre": "Acción - Shooter - Mundo abierto",
+    "developer": "Ubisoft Montreal",
+    "publisher": "Ubisoft",
+    "year": 2018,
+    "rating": 81,
+    "players": "1-2",
+    "cooperativo": "En línea",
+    "multijugador": "En línea",
+    "color": "#365314",
+    "cover": "http://imgfz.com/i/f4SFIUC.png",
+    "trailer": "RARURPrkBqc",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552520/8c2c63dfb8711e3bdaaeb2400668f690f24ab5b3/ss_8c2c63dfb8711e3bdaaeb2400668f690f24ab5b3.1920x1080.jpg?t=1792530774",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552520/93e1fad73390e7d7a73ab886300e7c26717a5c00/ss_93e1fad73390e7d7a73ab886300e7c26717a5c00.1920x1080.jpg?t=1792530774",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552520/7a3b7b4d6e56aa71b59367e4467cfc49715b6914/ss_7a3b7b4d6e56aa71b59367e4467cfc49715b6914.1920x1080.jpg?t=1792530774"
+    ],
+    "description": {
+      "es": "Enfréntate a la secta del Proyecto en Eden's Gate en Hope County, Montana. Un shooter en mundo abierto con libertad total para liberar la región, solo o en cooperativo.",
+      "en": "Confront the Project at Eden's Gate cult in Hope County, Montana. An open-world shooter with total freedom to liberate the region, solo or in co-op."
+    },
+    "download": {
+      "region": "CUSA05904 - USA",
+      "size": "47.4GB",
+      "format": "pkg",
+      "update": "1.19 - 21DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma (Castellano)",
+      "thanks": "High-Speed 007",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/OkRLuqc",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "devil-may-cry-4-special-edition-ps4",
+    "console": "ps4",
+    "title": "Devil May Cry 4 Special Edition",
+    "genre": "Acción - Hack and Slash",
+    "developer": "CAPCOM Co., Ltd.",
+    "publisher": "CAPCOM Co., Ltd.",
+    "year": 2015,
+    "rating": 75,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#1d4ed8",
+    "cover": "http://imgfz.com/i/LM46wOU.png",
+    "trailer": "Uz58uS7FZ28",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329050/ss_330f547c2e9f8e3149090caade6ea3544c98e98a.1920x1080.jpg?t=1785808952",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329050/ss_b258f3874668d8c28980f966fe66448758118877.1920x1080.jpg?t=1785808952",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/329050/ss_4d7a27ab8787e3c202d3a519bff3d555bfcc36e1.1920x1080.jpg?t=1785808952"
+    ],
+    "description": {
+      "es": "Edición especial del clásico hack and slash con Nero y Dante como protagonistas, más Vergil, Lady y Trish jugables. Combates estilizados a 1080p y 60 fps con el modo Caballero Oscuro.",
+      "en": "Special edition of the classic hack and slash starring Nero and Dante, plus playable Vergil, Lady, and Trish. Stylish combat at 1080p and 60 fps with Legendary Dark Knight mode."
+    },
+    "download": {
+      "region": "CUSA01599 - JPN",
+      "size": "23.7GB",
+      "format": "pkg",
+      "update": "1.02 - 8DLC",
+      "fw": "5.05+",
+      "languages": "Multi idioma",
+      "thanks": "Opoisso893/Golemnight",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/c3WIr8",
+          "color": "blue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crypt-custodian-ps5",
+    "console": "ps5",
+    "title": "Crypt Custodian",
+    "genre": "Aventura - Metroidvania - Acción",
+    "developer": "Kyle Thompson",
+    "publisher": "Kyle Thompson",
+    "year": 2024,
+    "rating": 80,
+    "players": "1",
+    "cooperativo": "No",
+    "multijugador": "No",
+    "color": "#334155",
+    "cover": "http://imgfz.com/i/ivxCdQ2.png",
+    "trailer": "-HLVf7MPy-E",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394650/ss_dd2811ab9fc099c9cd37dd4519be40132f051bbb.1920x1080.jpg?t=1777417867",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394650/ss_9f44b1307713fa641bbb92b48724aea67bce815e.1920x1080.jpg?t=1777417867",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394650/ss_9b9c7f750224b4d306a35a6e854f36218aff95ac.1920x1080.jpg?t=1777417867"
+    ],
+    "description": {
+      "es": "Metroidvania encantador donde juegas como Pluto, un gato condenado a limpiar el más allá. Explora un mundo interconectado, combate con tu escoba y haz amigos entre los fantasmas.",
+      "en": "A charming metroidvania where you play as Pluto, a cat sentenced to clean the afterlife. Explore an interconnected world, fight with your broom, and befriend ghosts."
+    },
+    "download": {
+      "region": "PPSA22451 - USA",
+      "size": "515MB",
+      "format": "pkg",
+      "update": "02.000.000",
+      "fw": "4.00+",
+      "languages": "Multi idioma",
+      "thanks": "Rapunzel - Farenheit",
+      "mod": "",
+      "links": [
+        {
+          "label": "Mediafire",
+          "url": "https://ouo.io/37US3d",
           "color": "blue"
         }
       ]
